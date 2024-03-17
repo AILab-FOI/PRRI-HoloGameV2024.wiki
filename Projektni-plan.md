@@ -26,6 +26,7 @@ Magdalena Markovinović i David Matijanić
 - Šime Braica
 - Vito Petrinjak
 - Ilan Blažek
+- Marin Orejaš
 - ...
 
 ## Rizici
