@@ -25,9 +25,9 @@ Magdalena Markovinović i David Matijanić
 - Dino Primorac - dokumentacija
 - Šime Braica
 - Vito Petrinjak
-- Ilan Blažek
+- Ilan Blažek - dokumentacija (ciljevi)
 - Marin Orejaš
-- Marko Posavec
+- Marko Posavec - dokumentacija (ciljevi)
 
 ## Rizici
 Radu: Šime Braica, Roko Horvat
