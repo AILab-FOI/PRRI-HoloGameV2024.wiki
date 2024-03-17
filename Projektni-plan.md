@@ -21,7 +21,7 @@ Magdalena Markovinović i David Matijanić
 - Roko Horvat - programiranje
 - Niko Lončar - programiranje
 - Magdalena markovinović - dokumentacija
-- Toni Ivanović - dizajn
+- Dino Primorac
 - ...
 
 ## Rizici
