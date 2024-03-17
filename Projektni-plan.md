@@ -15,7 +15,7 @@ Piše na Moodlu sve
 ## Odgovornosti
 
 **OVDJE se popišite i stavite odgovornosti!**
-- Ovdje vođa
+- Leonardo Andrašić - vođa
 - ...
 - David Matijanić - programiranje
 - ...
