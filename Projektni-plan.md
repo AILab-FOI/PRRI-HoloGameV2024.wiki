@@ -2,7 +2,7 @@
 
 ## Uvod i opis projekta
 
-Piše na Moodlu sve
+Dino Primorac
 
 ## Ciljevi projekta i uvjeti prihvaćanja
 
@@ -22,7 +22,7 @@ Magdalena Markovinović i David Matijanić
 - Niko Lončar - programiranje
 - Magdalena markovinović - dokumentacija
 - Toni Ivanović - dizajn
-- Dino Primorac - dokumentacija (Uvod i opis)
+- Dino Primorac - dokumentacija
 - Šime Braica
 - Vito Petrinjak
 - Ilan Blažek
