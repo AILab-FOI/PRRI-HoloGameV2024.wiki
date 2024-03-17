@@ -7,7 +7,7 @@ Dino Primorac, Vito Petrinjak
 ## Ciljevi projekta i uvjeti prihvaćanja
 
 Piše na Moodlu sve
-Ilan Blažek, Marko Posavec
+Ilan Blažek, Marko Posavec, Marin Orejaš
 
 ## Radni paketi i terminski plan
 
@@ -26,7 +26,7 @@ Magdalena Markovinović i David Matijanić
 - Šime Braica - dokumentacija (rizici)
 - Vito Petrinjak - dokumentacija
 - Ilan Blažek - dokumentacija (ciljevi)
-- Marin Orejaš
+- Marin Orejaš . dokumentacija
 - Marko Posavec - dokumentacija (ciljevi)
 
 ## Rizici
