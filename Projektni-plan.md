@@ -19,6 +19,7 @@ Magdalena Markovinović i David Matijanić
 - ...
 - David Matijanić - programiranje
 - Roko Horvat - programiranje
+- Magdalena markovinović - dokumentacija
 - ...
 
 ## Rizici
