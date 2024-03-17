@@ -21,7 +21,7 @@ Magdalena Markovinović i David Matijanić
 - Niko Lončar - programiranje
 - Magdalena markovinović - dokumentacija
 - Toni Ivanović - dizajn
-- Dino Primorac - dokumentacija
+- Dino Primorac - dokumentacija/dizajn
 - Šime Braica - dokumentacija (rizici)
 - Vito Petrinjak - dokumentacija
 - Ilan Blažek - dokumentacija (ciljevi)
