@@ -30,4 +30,4 @@ Magdalena Markovinović i David Matijanić
 - Marko Posavec
 
 ## Rizici
-Radu: Šime Braica, 
+Radu: Šime Braica, Roko Horvat
