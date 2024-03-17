@@ -17,7 +17,7 @@ Magdalena Markovinović i David Matijanić
 **OVDJE se popišite i stavite odgovornosti!**
 - Leonardo Andrašić - vođa
 - David Matijanić - programiranje
-- Roko Horvat - programiranje
+- Roko Horvat - programiranje (backend), dokumentacija (rizici)
 - Niko Lončar - programiranje, game dizajn
 - Magdalena markovinović - dokumentacija
 - Toni Ivanović - dizajn
