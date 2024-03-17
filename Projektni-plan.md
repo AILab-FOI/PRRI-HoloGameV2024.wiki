@@ -22,6 +22,7 @@ Magdalena Markovinović i David Matijanić
 - Niko Lončar - programiranje
 - Magdalena markovinović - dokumentacija
 - Dino Primorac
+- Šime Braica
 - ...
 
 ## Rizici
