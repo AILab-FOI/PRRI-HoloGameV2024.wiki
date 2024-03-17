@@ -18,6 +18,7 @@ Piše na Moodlu sve
 - Leonardo Andrašić - vođa
 - ...
 - David Matijanić - programiranje
+- Roko Horvat - programiranje
 - ...
 
 ## Rizici
