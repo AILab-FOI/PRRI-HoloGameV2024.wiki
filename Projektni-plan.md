@@ -22,11 +22,12 @@ Magdalena Markovinović i David Matijanić
 - Niko Lončar - programiranje
 - Magdalena markovinović - dokumentacija
 - Toni Ivanović - dizajn
-- Dino Primorac - dizajn/programiranje?
+- Dino Primorac
 - Šime Braica
 - Vito Petrinjak
 - Ilan Blažek
 - Marin Orejaš
+- Marko Posavec
 - ...
 
 ## Rizici
