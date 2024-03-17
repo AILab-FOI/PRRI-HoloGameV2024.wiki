@@ -10,7 +10,7 @@ Piše na Moodlu sve
 
 ## Radni paketi i terminski plan
 
-Piše na Moodlu sve
+Magdalena Markovinović i David Matijanić
 
 ## Odgovornosti
 
