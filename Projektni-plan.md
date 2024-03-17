@@ -6,7 +6,7 @@ Piše na Moodlu sve
 
 ## Ciljevi projekta i uvjeti prihvaćanja
 
-Piše na Moodlu sve -
+Piše na Moodlu sve
 Ilan Blažek
 Marko Posavec
 
@@ -31,5 +31,4 @@ Magdalena Markovinović i David Matijanić
 - Marko Posavec
 
 ## Rizici
-
-Ovdje se pišu rizici.
+Radu: Šime Braica, 
