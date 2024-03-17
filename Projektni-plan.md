@@ -22,7 +22,7 @@ Magdalena Markovinović i David Matijanić
 - Niko Lončar - programiranje
 - Magdalena markovinović - dokumentacija
 - Toni Ivanović - dizajn
-- Dino Primorac - dokumentacija
+- Dino Primorac - dokumentacija (Uvod i opis)
 - Šime Braica
 - Vito Petrinjak
 - Ilan Blažek
