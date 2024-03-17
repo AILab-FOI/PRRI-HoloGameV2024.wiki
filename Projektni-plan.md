@@ -7,8 +7,7 @@ Piše na Moodlu sve
 ## Ciljevi projekta i uvjeti prihvaćanja
 
 Piše na Moodlu sve
-Ilan Blažek
-Marko Posavec
+Ilan Blažek, Marko Posavec
 
 ## Radni paketi i terminski plan
 
