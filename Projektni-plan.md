@@ -23,7 +23,7 @@ Magdalena Markovinović i David Matijanić
 - Magdalena markovinović - dokumentacija
 - Toni Ivanović - dizajn
 - Dino Primorac - dokumentacija
-- Šime Braica
+- Šime Braica - dokumentacija (rizici)
 - Vito Petrinjak
 - Ilan Blažek - dokumentacija (ciljevi)
 - Marin Orejaš
