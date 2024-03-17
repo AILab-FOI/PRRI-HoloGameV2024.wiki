@@ -16,7 +16,6 @@ Magdalena Markovinović i David Matijanić
 
 **OVDJE se popišite i stavite odgovornosti!**
 - Leonardo Andrašić - vođa
-- ...
 - David Matijanić - programiranje
 - Roko Horvat - programiranje
 - Niko Lončar - programiranje
@@ -28,7 +27,6 @@ Magdalena Markovinović i David Matijanić
 - Ilan Blažek
 - Marin Orejaš
 - Marko Posavec
-- ...
 
 ## Rizici
 
