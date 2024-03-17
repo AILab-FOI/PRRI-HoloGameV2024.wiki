@@ -2,7 +2,7 @@
 
 ## Uvod i opis projekta
 
-Dino Primorac
+Dino Primorac, Vito Petrinjak
 
 ## Ciljevi projekta i uvjeti prihvaćanja
 
