@@ -6,7 +6,6 @@ Dino Primorac, Vito Petrinjak
 
 ## Ciljevi projekta i uvjeti prihvaćanja
 
-Piše na Moodlu sve
 Ilan Blažek, Marko Posavec, Marin Orejaš
 
 ## Radni paketi i terminski plan
