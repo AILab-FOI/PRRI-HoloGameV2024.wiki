@@ -19,6 +19,7 @@ Magdalena Markovinović i David Matijanić
 - ...
 - David Matijanić - programiranje
 - Roko Horvat - programiranje
+- Niko Lončar - programiranje
 - Magdalena markovinović - dokumentacija
 - ...
 
