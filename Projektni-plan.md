@@ -18,7 +18,7 @@ Magdalena Markovinović i David Matijanić
 - Leonardo Andrašić - vođa
 - David Matijanić - programiranje
 - Roko Horvat - programiranje
-- Niko Lončar - programiranje
+- Niko Lončar - programiranje, game dizajn
 - Magdalena markovinović - dokumentacija
 - Toni Ivanović - dizajn
 - Dino Primorac - dokumentacija/dizajn
