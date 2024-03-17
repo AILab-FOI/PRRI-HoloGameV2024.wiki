@@ -26,7 +26,7 @@ Magdalena Markovinović i David Matijanić
 - Šime Braica - dokumentacija (rizici)
 - Vito Petrinjak - dokumentacija
 - Ilan Blažek - dokumentacija (ciljevi)
-- Marin Orejaš . dokumentacija
+- Marin Orejaš - dokumentacija
 - Marko Posavec - dokumentacija (ciljevi)
 
 ## Rizici
