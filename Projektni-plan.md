@@ -24,7 +24,7 @@ Magdalena Markovinović i David Matijanić
 - Toni Ivanović - dizajn
 - Dino Primorac - dokumentacija
 - Šime Braica - dokumentacija (rizici)
-- Vito Petrinjak
+- Vito Petrinjak - dokumentacija
 - Ilan Blažek - dokumentacija (ciljevi)
 - Marin Orejaš
 - Marko Posavec - dokumentacija (ciljevi)
