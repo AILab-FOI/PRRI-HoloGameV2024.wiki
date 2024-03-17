@@ -23,6 +23,7 @@ Magdalena Markovinović i David Matijanić
 - Magdalena markovinović - dokumentacija
 - Dino Primorac
 - Šime Braica
+- Vito Petrinjak
 - ...
 
 ## Rizici
