@@ -30,7 +30,7 @@ Planiranje objave izlaza na GitHub-u:
 
 * Kreiranje repozitorija na GitHub-u za projekt video igre.
 * Objavljivanje izvornog koda igre na GitHub-u radi transparentnosti i pružanja mogućnosti za uvid i suradnju između kolega na projektu.
-* Dodavanje dokumentacije u repozitorij koja će sadržavati upute za instalaciju, uporabu, prilagodbu i ostale potrebne informacije za razvojne timove i korisnike.
+* Dodavanje dokumentacije u repozitorij koja će sadržavati upute za instalaciju, uporabu, prilagodbu i ostale potrebne informacije za razvojni tim i korisnike.
 * Redovito ažuriranje repozitorija s novim verzijama igre i dokumentacijom, te praćenje povratnih informacija i prijedloga korisnika.
 
 Određivanje kriterija za prihvaćanje projekta:
