@@ -37,7 +37,7 @@ Određivanje kriterija za prihvaćanje projekta:
 
 * Igra mora biti potpuno funkcionalna te mora sadržavati grafiku poput igara iz 1980-ih, s mogućnošću igranja i napredovanja kroz sve levela bez ozbiljnih tehničkih smetnji.
 * Grafika, zvuk i dizajn levela trebaju vjerno odražavati cyberpunk tematiku te stvoriti imerzivno iskustvo za igrače.
-* Igra treba imati dovoljno visoke performanse na konzolama iz 1980-ih, bez značajnih zastoja ili problema s glatkoćom igranja.
+* Igra treba imati dovoljno visoke performanse na HoloGame računalu, bez značajnih zastoja ili problema s glatkoćom igranja.
 * Dokumentacija treba biti detaljna, jasna i korisna za sve koji se bave razvojem, održavanjem ili korištenjem igre.
 * Igra mora proći kroz temeljito testiranje kako bi se osiguralo da nema ozbiljnih bugova ili problema s funkcionalnošću.
 * Bitno je uzeti u obzir povratne informacije i prijedloge korisnika te prilagoditi igru prema potrebama i preferencijama igrača.
