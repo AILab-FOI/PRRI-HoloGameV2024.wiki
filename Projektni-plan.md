@@ -29,11 +29,14 @@ Radni paketi su sljedeći:
 - Razvoj završne verzije igrice:
     - osnovna se verzija igrice unaprjeđuje s vremenom
     - izrada konačne grafike te izgradnja levela
+    - povezivanje u cjelinu
 - Testiranje završne verzije:
     - provjera svih potrebnih funkcionalnosti
     - _playtesting_, odnosno je li igrica zabavna, težina igranja...
 - Isporuka igrice: konačna se igrica u cjelosti isporučuje te funkcionira na sustavu Hologame-V
     - konačna se igria u cjelosti isporučuje te funkcionira na sustavu Hologame-V
+
+Dokumentacija će se kontinuirano pisati i unaprjeđivati kako cjelovita igrica prolazi kroz proces razvoja!
 
 ## Odgovornosti
 
