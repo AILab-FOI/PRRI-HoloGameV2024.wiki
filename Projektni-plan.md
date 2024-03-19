@@ -17,7 +17,30 @@ Dizajn platforme kombinira tehnološku inovaciju s retro estetikom. Kućište ko
 
 ## Ciljevi projekta i uvjeti prihvaćanja
 
-Ilan Blažek, Marko Posavec, Marin Orejaš
+Definiranje ciljeva projekta:
+
+* Razvoj video igre s retro estetikom, odnosno tematikom cyberpunka.
+* Stvaranje nekoliko različitih levela unutar igre koji su izazovni, zanimljivi i odražavaju tematiku cyberpunka.
+* Postizanje visokog standarda kvalitete u izgledu i zvuku igre koji će dodatno naglasiti retro cyberpunk atmosferu.
+* Osigurati glatko iskustvo igranja bez prevelikih zahtjeva za hardverom, prilagođavajući grafiku igre konzolama iz 1980-ih.
+* Dostavljanje detaljne dokumentacije koja će olakšati razumijevanje, razvoj i održavanje igre.
+* Provođenje temeljitog testiranja igre kako bi se osigurala stabilnost, funkcionalnost i korisničko iskustvo, te pružanje potrebnih ispravaka ako je potrebno.
+
+Planiranje objave izlaza na GitHub-u:
+
+* Kreiranje repozitorija na GitHub-u za projekt video igre.
+* Objavljivanje izvornog koda igre na GitHub-u radi transparentnosti i pružanja mogućnosti za uvid i suradnju između kolega na projektu.
+* Dodavanje dokumentacije u repozitorij koja će sadržavati upute za instalaciju, uporabu, prilagodbu i ostale potrebne informacije za razvojne timove i korisnike.
+* Redovito ažuriranje repozitorija s novim verzijama igre i dokumentacijom, te praćenje povratnih informacija i prijedloga korisnika.
+
+Određivanje kriterija za prihvaćanje projekta:
+
+* Igra mora biti potpuno funkcionalna te mora sadržavati grafiku poput igara iz 1980-ih, s mogućnošću igranja i napredovanja kroz sve levela bez ozbiljnih tehničkih smetnji.
+* Grafika, zvuk i dizajn levela trebaju vjerno odražavati cyberpunk tematiku te stvoriti imerzivno iskustvo za igrače.
+* Igra treba imati dovoljno visoke performanse na konzolama iz 1980-ih, bez značajnih zastoja ili problema s glatkoćom igranja.
+* Dokumentacija treba biti detaljna, jasna i korisna za sve koji se bave razvojem, održavanjem ili korištenjem igre.
+* Igra mora proći kroz temeljito testiranje kako bi se osiguralo da nema ozbiljnih bugova ili problema s funkcionalnošću.
+* Bitno je uzeti u obzir povratne informacije i prijedloge korisnika te prilagoditi igru prema potrebama i preferencijama igrača.
 
 ## Radni paketi i terminski plan
 
