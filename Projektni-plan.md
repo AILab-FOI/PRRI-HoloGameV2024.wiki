@@ -2,7 +2,18 @@
 
 ## Uvod i opis projekta
 
-Dino Primorac, Vito Petrinjak
+Projekt HoloGame V predstavlja spoj inovacije, nostalgije i zabave, stvarajući  igru za platformu koja nudi jedinstveno iskustvo kroz upotrebu volumetrijskog monitora.
+
+Platforma se temelji na sljedećim komponentama:
+RPi4 mikrokontroler: Glavna računalna jedinica koja upravlja svim aspektima konzole i igre.
+Volumetrijski monitor: Omogućuje stvaranje dojma holograma, pružajući korisnicima jedinstveno vizualno iskustvo.
+Zvučnici: Pružaju zvučni efekt koji doprinosi boljem doživljaju igara.
+Senzori: Dodatne komponente poput senzora pokreta ili kamere mogu se integrirati prema potrebi za poboljšanje korisničkog iskustva.
+
+Korisnici platforme HoloGame V su ljubitelji igara svih dobnih skupina koji cijene inovativne tehnološke koncepte i nostalgiju za retro gamingom. Platforma je namijenjena kako rekreativnim igračima tako i entuzijastima koji traže novo iskustvo igranja igara.
+
+Dizajn platforme kombinira tehnološku inovaciju s retro estetikom. Kućište konzole oblikovano je poput ormara u stilu konzola iz 1980-ih godina, dok će grafičko sučelje igre biti dizajnirano u minimalističkom retro stilu. Korisnici će se osjećati kao da koriste klasičnu konzolu, dok će istovremeno doživjeti suvremenu tehnologiju holografskog prikaza.
+
 
 ## Ciljevi projekta i uvjeti prihvaćanja
 
@@ -55,7 +66,7 @@ _link na aplikaciju:_ https://sharing.clickup.com/43298677/g/h/199bvn-88/b4e361e
 - Toni Ivanović - dizajn
 - Dino Primorac - dokumentacija/dizajn
 - Šime Braica - dokumentacija (rizici)
-- Vito Petrinjak - dokumentacija
+- Vito Petrinjak - dizajn, dokumentacija
 - Ilan Blažek - dokumentacija (ciljevi)
 - Marin Orejaš - dokumentacija (ciljevi)
 - Marko Posavec - dokumentacija (ciljevi)
