@@ -36,7 +36,7 @@ Radni paketi su sljedeći:
 - Isporuka igrice: konačna se igrica u cjelosti isporučuje te funkcionira na sustavu Hologame-V
     - konačna se igria u cjelosti isporučuje te funkcionira na sustavu Hologame-V
 
-Dokumentacija će se kontinuirano pisati i unaprjeđivati kako cjelovita igrica prolazi kroz proces razvoja!
+<span style="color: yellow;">Dokumentacija će se kontinuirano pisati i unaprjeđivati kako cjelovita igrica prolazi kroz proces razvoja!</span>
 
 ## Odgovornosti
 
