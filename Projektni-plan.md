@@ -122,10 +122,12 @@ Uključiti testiranje u rane faze projekta.
 
 3. Nedostatak resursa:
 
-Rizik: Nedostatak umjetničkih djela, glazbe, zvučnih efekata ili drugih resursa.
+Rizik: Nedostatak glazbe, zvučnih efekata, hardvera, softvera, alata za razvoj ili drugih resursa.
 
 Kontingencijski plan:
 Koristiti besplatne resurse ili stvoriti vlastite resurse.
+Praćenje i upravljanje potrošnjom resursa kako bi se osiguralo da su dostupni potrebni resursi tijekom cijelog projekta. 
+Traženje podrške od fakultetskih resursa ili drugih kolega ako dođe do nedostatka resursa.
 Suočiti se s manjim brojem nivoa ili elemenata u igri.
 
 4. Nedostatak motivacije:
