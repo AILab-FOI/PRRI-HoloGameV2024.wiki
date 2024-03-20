@@ -98,4 +98,73 @@ Timski sastanak će se odvijati za vrijeme labaratorijskih vježbi te po potrebi
 - Nimaj Dupanović - dizajn, programiranje, dokumentacija
 
 ## Rizici
-Radu: Šime Braica, Roko Horvat
+Rizici i kontingencijski planovi:
+
+1. Problemi s vremenom:
+
+Rizik: Nedostatak vremena za dovršetak svih planiranih elemenata igre.
+
+Kontingencijski plan:
+Prioritetno razviti ključne elemente igre i ostaviti manje bitne elemente za kasnije.
+Razviti manji i fokusiraniji projekt ako je potrebno.
+Dobro planiranje i praćenje napretka projekta.
+Po potrebi angažirati dodatne resurse.
+
+2. Tehnički problemi:
+
+Rizik: Neočekivane tehničke poteškoće s programiranjem, fizikom igre ili integracijom različitih elemenata.
+
+Kontingencijski plan:
+Koristiti jednostavnije tehnike i alate za razvoj.
+Podijeliti probleme na manje i lakše rješive dijelove.
+Tražiti pomoć od mentora, profesora ili online foruma.
+Uključiti testiranje u rane faze projekta.
+
+3. Nedostatak resursa:
+
+Rizik: Nedostatak umjetničkih djela, glazbe, zvučnih efekata ili drugih resursa.
+
+Kontingencijski plan:
+Koristiti besplatne resurse ili stvoriti vlastite resurse.
+Suočiti se s manjim brojem nivoa ili elemenata u igri.
+
+4. Nedostatak motivacije:
+
+Rizik: Članovi tima gube motivaciju tijekom projekta.
+
+Kontingencijski plan:
+Redovito održavati sastanke tima i slaviti postignuća.
+Postaviti realne ciljeve i zadatke.
+Uključiti zabavne elemente u proces razvoja.
+Pronaći načine nagrađivanja i motivacije članova tima.
+
+5. Neslaganje u timu:
+
+Rizik: Neslaganje oko vizije igre, dizajna ili implementacije.
+
+Kontingencijski plan:
+Uvesti jasne procese donošenja odluka.
+Aktivno slušati i poštivati ​​mišljenja svih članova tima.
+Usredotočiti se na zajedničke ciljeve projekta.
+
+6. Gubitak članova tima:
+
+Rizik: Gubitak ključnih članova tima
+
+Kontingencijski plan: 
+Razvoj plana kontinuiteta poslovanja koji će omogućiti nastavak razvoja igre čak i u slučaju neočekivanih događaja poput gubitka članova tima.
+Ovo može uključivati planiranje za zamjenu ključnih članova tima  ili osiguranje dodatnih resursa u slučaju potrebe.
+
+7. Reputacijski rizik:
+
+Rizik: Negativne ocjene ili komentari od profesora ili kolega.
+
+Kontingencijski plan: Aktivno prihvaćanje konstruktivne kritike i prilagodba projektnih aktivnosti kako bi se poboljšala kvaliteta rada i zadovoljili kriteriji ocjenjivanja.
+
+
+8. Kršenje autorskih prava
+
+Rizik: Kršenje autorskih prava ili tuđih intelektualnih vlasništva.
+
+Kontingencijski plan: 
+Pažljivo istraživanje pravnih aspekata i osiguravanje da su svi elementi igre originalni ili da imamo pravo korištenja tuđih resursa.
