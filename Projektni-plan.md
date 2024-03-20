@@ -93,6 +93,7 @@ _link na aplikaciju:_ https://sharing.clickup.com/43298677/g/h/199bvn-88/b4e361e
 - Ilan Blažek - dokumentacija (ciljevi)
 - Marin Orejaš - dokumentacija (ciljevi)
 - Marko Posavec - dokumentacija (ciljevi)
+- Nimaj Dupanović - dizajn, programiranje, dokumentacija
 
 ## Rizici
 Radu: Šime Braica, Roko Horvat
