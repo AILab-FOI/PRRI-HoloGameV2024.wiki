@@ -79,6 +79,8 @@ _link na aplikaciju:_ https://sharing.clickup.com/43298677/g/h/199bvn-88/b4e361e
 
 ## Odgovornosti
 
+Timski sastanak će se odvijati za vrijeme labaratorijskih vježbi te po potrebi za vikend. Komunikacijski kanali koje koristimo su Whatsapp i Discord. Samo praćenje će se odvijati pomoću github commit sistema, gdje se može prepoznati tko je napravio promijenu, kakva je promijena napravljena i kada je napravljena.
+
 Članovi su sljedeći:
 
 - Leonardo Andrašić - vođa
