@@ -94,7 +94,7 @@ Timski sastanak će se odvijati za vrijeme labaratorijskih vježbi te po potrebi
 - Toni Ivanović - dizajn
 - Dino Primorac - dizajn/itch.io
 - Šime Braica - dokumentacija (rizici)
-- Vito Petrinjak - dizajn, dokumentacija
+- Vito Petrinjak - zvuk/glazba
 - Ilan Blažek - dokumentacija (ciljevi)
 - Marin Orejaš - dokumentacija (ciljevi)
 - Marko Posavec - dokumentacija (ciljevi)
