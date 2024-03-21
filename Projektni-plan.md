@@ -89,7 +89,7 @@ Timski sastanak će se odvijati za vrijeme labaratorijskih vježbi te po potrebi
 - Niko Lončar - programiranje, game dizajn
 - Magdalena markovinović - dokumentacija
 - Toni Ivanović - dizajn
-- Dino Primorac - dokumentacija/dizajn
+- Dino Primorac - dizajn/itch.io
 - Šime Braica - dokumentacija (rizici)
 - Vito Petrinjak - dizajn, dokumentacija
 - Ilan Blažek - dokumentacija (ciljevi)
