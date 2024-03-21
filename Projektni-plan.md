@@ -54,7 +54,7 @@ Radni paketi su sljedeći:
     - osmišljavanje dizajna levela i njihovih obilježja
 - Dizajn igrice:
     - dizajniranje stila, grafike i zvukova za igricu kako bi se igrica uklopila u _retro_ estetiku te se uklopila s izgledom sustava Hologame-V
-    - u slučaju preuzimanja resursa (npr. gotov dizajn likova i/ili zvukova) sa third party izvora, potrebna je njihova prilagodba kako bi se uklopila potrebama igrice koju radimo
+    - u slučaju preuzimanja resursa (npr. gotov dizajn likova i/ili zvukova) sa third party izvora, potrebna je njihova prilagodba kako bi se uklopila sa zadanim ciljevima
 - Razvoj početne verzije igrice:
     - razvoj osnovnih objekata i sustava u igrici (minimalno potrebno kako bi bila funkcionalna)
     - razvoj i programiranje kontrola
