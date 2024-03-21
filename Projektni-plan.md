@@ -71,9 +71,10 @@ Radni paketi su sljedeći:
     - provjera svih potrebnih funkcionalnosti
     - _playtesting_, odnosno je li igrica zabavna, težina igranja...
 - Isporuka igrice:
-    - konačna se igrica u cjelosti isporučuje te funkcionira na sustavu Hologame-V
-
-Dokumentacija će se kontinuirano pisati i unaprjeđivati kako cjelovita igrica prolazi kroz proces razvoja!
+    - spajanje svih dijelova igrice u jednu cjelinu
+    - konačna se igrica isporučuje te funkcionira na sustavu Hologame-V
+- Kontinuirano dokumentiranje:
+    - cjelokupni proces razvoja će se dokumentirati kroz cijelo trajanje razvoja
 
 ### Gantogram aktivnosti
 _link na aplikaciju:_ https://sharing.clickup.com/43298677/g/h/199bvn-88/b4e361eb3be8351
