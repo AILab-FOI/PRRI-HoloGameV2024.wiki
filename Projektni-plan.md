@@ -52,6 +52,7 @@ Radni paketi su sljedeći:
 - Game art:
     - osmišljavanje priče igrice i "grube skice" izgleda likova
     - osmišljavanje dizajna levela i njihovih obilježja
+    - osmišljavanje potrebnih zvukova
 - Dizajn igrice:
     - dizajniranje stila, grafike i zvukova za igricu kako bi se igrica uklopila u _retro_ estetiku te se uklopila s izgledom sustava Hologame-V
     - u slučaju preuzimanja resursa (npr. gotov dizajn likova i/ili zvukova) sa third party izvora, potrebna je njihova prilagodba kako bi se uklopila sa zadanim ciljevima
