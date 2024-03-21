@@ -49,10 +49,12 @@ Radni paketi su sljedeći:
 - Planiranje projekta:
     - dogovaranje o raznim aspektima projekta, kao što su kreiranje projektnog plana
     - upoznavanje sa softverom koji će se koristiti
+- Game art:
+    - osmišljavanje priče igrice i "grube skice" izgleda likova
+    - osmišljavanje dizajna levela i njihovih obilježja
 - Dizajn igrice:
-    - osmišljavanje priče igrice
-    - osmišljavanje dizajna levela
     - dizajniranje stila, grafike i zvukova za igricu kako bi se igrica uklopila u _retro_ estetiku te se uklopila s izgledom sustava Hologame-V
+    - u slučaju preuzimanja resursa (npr. gotov dizajn likova i/ili zvukova) sa third party izvora, potrebna je njihova prilagodba kako bi se uklopila potrebama igrice koju radimo
 - Razvoj početne verzije igrice:
     - razvoj osnovnih objekata i sustava u igrici (minimalno potrebno kako bi bila funkcionalna)
     - razvoj i programiranje kontrola
