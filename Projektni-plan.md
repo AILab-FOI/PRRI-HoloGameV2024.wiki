@@ -79,7 +79,8 @@ Radni paketi su sljedeći:
 ### Gantogram aktivnosti
 _link na aplikaciju:_ https://sharing.clickup.com/43298677/g/h/199bvn-88/b4e361eb3be8351
 
-![gatt PRRi](https://github.com/AILab-FOI/PRRI-HoloGameV2024/assets/126497369/a5e5de4d-e31b-4e11-997d-389d6e70d074)
+![gantt PRRI](https://github.com/AILab-FOI/PRRI-HoloGameV2024/assets/126497251/c3fa8bf9-7f87-4f1f-8e51-22ce7cf18f0c)
+
 
 ## Odgovornosti
 
