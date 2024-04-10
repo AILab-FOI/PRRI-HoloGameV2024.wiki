@@ -22,7 +22,7 @@ U novootvorenom prozoru s desne strane na samom vrhu pisat će `Assignees` i isp
 
 (mislim da za ostalim labelama nema potrebe)
 
-## **Ako si ne dodijelite minimalno jedan zadatak, bit će vam dodijeljen od strane vođe, zato vas molim da se izjasnite što pirije i podijelite zadatke ravnomjerno.**
+**Ako si ne dodijelite minimalno jedan zadatak, bit će vam dodijeljen od strane vođe, zato vas molim da se izjasnite što pirije i podijelite zadatke ravnomjerno.**
 
 ## Kreiranje grana iz githuba (prvi način)
 
@@ -84,4 +84,4 @@ https://www.youtube.com/watch?v=Ab6Xjl3LECE
 
 (ps: vi ćete imati puno više commitova nego što je prikazano u videu)
 
-### Ako budete imali problema tj. konflikte dok spajate grane, obratite se za pomoć u grupi.
+**Ako budete imali problema tj. konflikte dok spajate grane, obratite se za pomoć u grupi.**
