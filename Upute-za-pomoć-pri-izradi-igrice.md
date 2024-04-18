@@ -1,5 +1,10 @@
 # Upute za upravljanje githubom  i git-om
 
+Korisni linkovi:
+- tic80 documentation github: https://github.com/nesbox/TIC-80/wiki
+- TIC-80 Platformer youtube: https://youtube.com/playlist?list=PLOUbntoMeucFBoxH6-AkpyHA2DJ5oBSPB&si=PONYODgPPrVbW4DA
+- online alat za izradu sprite-ova: https://www.piskelapp.com/
+
 ## Zadatci (issue)
 Kako bi smanjili koliziju oko određivanja i dodjeljivanja zadataka, svima su dodjeljeni određeni zadaci koje morate riješiti.
 Kako bi vidjeli koji su vaši zadaci kliknite `Issues` u gornjem desnom kutu ekrana, zatim gumb `Filters` -> `Everithing assigned to you`. Izlistat će vam se zadaci koju su vama dodijeljeni ili koji ste si sami dodijelili.
