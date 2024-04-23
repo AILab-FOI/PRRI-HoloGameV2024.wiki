@@ -98,3 +98,10 @@ Na toj stranici biti će gumb za stvaraje novog pull requesta **New pull reqest*
 
 ![image](https://github.com/AILab-FOI/PRRI-HoloGameV2024/assets/126497369/ece7a9a0-97db-4836-b080-0e95107e4842)
 Odabetite svoju granu **(označeno vrvenim krugom)**. Tek tada će vam biti omogućen gumb **Create pull request**.
+
+Nakon prritiska tog gumba otvoriti će vam se zaslon s formom za opis zahtjeva:
+![image](https://github.com/AILab-FOI/PRRI-HoloGameV2024/assets/126497369/6689e276-435c-4488-bb72-15bae3cb9260)
+
+### Bitno je da stavite osobe koje će reviewat kod i da sebe stavite kao assignee!!!
+
+Nakon što ste sve ovo napravili, možete kliknuti gummb **Create pull request**.
