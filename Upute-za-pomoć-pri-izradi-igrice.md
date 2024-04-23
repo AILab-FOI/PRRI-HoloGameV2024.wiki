@@ -90,3 +90,11 @@ https://www.youtube.com/watch?v=Ab6Xjl3LECE
 (ps: vi ćete imati puno više commitova nego što je prikazano u videu)
 
 **Ako budete imali problema tj. konflikte dok spajate grane, obratite se za pomoć u grupi.**
+
+# Kako napisati Pull request
+Pull request je zahtjev za spajanje grane na neku granu (obično je to main grana).
+Kada ste zadovoljni promjenama koje ste napravili na svojoj grani, odete na github i u gornjoj navigaciji odaberete **Pull requests**.
+Na toj stranici biti će gumb za stvaraje novog pull requesta **New pull reqest**.
+
+![image](https://github.com/AILab-FOI/PRRI-HoloGameV2024/assets/126497369/ece7a9a0-97db-4836-b080-0e95107e4842)
+Odabetite svoju granu **(označeno vrvenim krugom)**. Tek tada će vam biti omogućen gumb **Create pull request**.
