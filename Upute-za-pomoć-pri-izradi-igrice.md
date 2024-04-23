@@ -105,4 +105,4 @@ Nakon prritiska tog gumba otvoriti će vam se zaslon s formom za opis zahtjeva:
 Opišite detaljno što te mijenjali u kodu.
 ### Bitno je da stavite osobe koje će reviewat kod i da sebe stavite kao assignee!!!
 
-Nakon što ste sve ovo napravili, možete kliknuti gummb **Create pull request**.
+Nakon što ste sve ovo napravili, možete kliknuti gumb **Create pull request**.
