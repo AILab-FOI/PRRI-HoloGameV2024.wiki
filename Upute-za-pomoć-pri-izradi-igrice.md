@@ -102,6 +102,7 @@ Odabetite svoju granu **(označeno vrvenim krugom)**. Tek tada će vam biti omog
 Nakon prritiska tog gumba otvoriti će vam se zaslon s formom za opis zahtjeva:
 ![image](https://github.com/AILab-FOI/PRRI-HoloGameV2024/assets/126497369/6689e276-435c-4488-bb72-15bae3cb9260)
 
+Opišite detaljno što te mijenjali u kodu.
 ### Bitno je da stavite osobe koje će reviewat kod i da sebe stavite kao assignee!!!
 
 Nakon što ste sve ovo napravili, možete kliknuti gummb **Create pull request**.
