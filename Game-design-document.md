@@ -18,39 +18,40 @@ Toni Ivanović
 Varaždin, Travanj 2024.
 
 ## Sadržaj
-1. [Sažetak](#Sažetak)
-2. [Igranje](#Igranje)
-    - [Mehanike igre](#Mehanike-igre)
-    - [Progresija igre](#Progresija-igre)
-    - [Izazovi i nagrade](#Izazovi-i-nagrade)
-    - [Sučelje i korisničko iskustvo](#Sučelje-i-korisničko-iskustvo)
-3. [Priča i okružje](#Priča-i-okružje)
-    - [Postavke svijeta](#Postavke-svijeta)
-    - [Likovi](#Likovi)
-4. [Vizuali](#Vizuali)
-    - [Vizualni stil](#Vizualni-stil)
-    - [Dizajn likova](#Dizajn-likova)
-    - [Dizajn okružja](#Dizajn-okružja)
-5. [Zvuk i glazba](#Zvuk-i-glazba)
-    - [Zvučni efekti](#Zvučni-efekti)
-6. [Tehnički opis](#Tehnički-opis)
-    - [Stroj igre](#Stroj-igre)
-    - [Platforme](#Platforme)
-    - [Sustavski zahtjevi](#Sustavski-zahtjevi)
-7. [Plan razvoja](#Plan-razvoja)
-    - [Ključne točke](#Ključne-točke)
-    - [Pregled proračuna](#Pregled-proračuna)
-    - [Analiza rizika](#Analiza-rizika)
-8. [Marketing i monetizacija](#Marketing-i-monetizacija)
-    - [Marketinška strategija](#Marketinška-strategija)
-    - [Strategija monetizacije](#Strategija-monetizacije)
-9. [Dodaci](#Dodaci)
-    - [Reference](#Reference)
-    - [Izvori i licence](#Izvori-i-licence)
-    - [Riječnik](#Riječnik)
-    - [Dnevnik promjena](#Dnevnik-promjena)
+1. [Sažetak](#1-sažetak)
+2. [Igranje](#2-igranje)
+    - [Mehanike igre](#21-mehanike-igre)
+    - [Progresija igre](#22-progresija-igre)
+    - [Izazovi i nagrade](#23-izazovi-i-nagrade)
+    - [Sučelje i korisničko iskustvo](#24-sučelje-i-korisničko-iskustvo)
+3. [Priča i okružje](#3-priča-i-okružje)
+    - [Postavke svijeta](#31-postavke-svijeta)
+    - [Likovi](#32-likovi)
+4. [Vizuali](#4-vizuali)
+    - [Vizualni stil](#41-vizualni-stil)
+    - [Dizajn likova](#42-dizajn-likova)
+    - [Dizajn okružja](#43-dizajn-okružja)
+5. [Zvuk i glazba](#5-zvuk-i-glazba)
+    - [Zvučni efekti](#51-zvučni-efekti)
+    - [Glazba](#52-glazba)
+6. [Tehnički opis](#6-tehnički-opis)
+    - [Stroj igre](#61-stroj-igre)
+    - [Platforme](#62-platforme)
+    - [Sustavski zahtjevi](#63-sustavski-zahtjevi)
+7. [Plan razvoja](#7-plan-razvoja)
+    - [Ključne točke](#71-ključne-točke)
+    - [Pregled proračuna](#72-pregled-proračuna)
+    - [Analiza rizika](#73-analiza-rizika)
+8. [Marketing i monetizacija](#8-marketing-i-monetizacija)
+    - [Marketinška strategija](#81-marketinška-strategija)
+    - [Strategija monetizacije](#82-strategija-monetizacije)
+9. [Dodaci](#9-dodaci)
+    - [Reference](#91-reference)
+    - [Izvori i licence](#92-izvori-i-licence)
+    - [Riječnik](#93-riječnik)
+    - [Dnevnik promjena](#94-dnevnik-promjena)
 
-## Sažetak
+## 1. Sažetak
 
 Projekt igre koji se razvija predstavlja izuzetnu sinergiju klasičnog 2D platformera i akcijskog cyberpunk žanra oživljen kroz estetiku i tehnologiju osamdesetih i devedesetih godina. Igrači se uranjaju u svijet budućnosti gdje tehnologija preplavljuje društvo. Svaki level je posebno dizajniran kako bi pružio jedinstvene izazove i napredak u vidu oružja i ostali tehnologija dok igrači navigiraju kroz složene platforme u borbi s neprijateljima izbjegavajući opasnosti i želji za napretkom odnosnom dostizanje nove razine.
 
@@ -58,11 +59,11 @@ Ciljana publika ovog projekta proširuje se od ljubitelja retro igara koji će u
 
 Jedinstvenost ovog projekta leži u njegovom dvostrukom pristupu a to su kao sredstvu zabave i kao edukativnom alatu. Igra je razvijena unutar TIC-80 konzole odavanjem počasti retro igraćim sustavima i pružanjem platforme koja je istovremeno intuitivna i pristupačna za programiranje na nekoj fakultetskoj razini budući da se većina razvojnog tima nikada nije susrela s razvojem video igre. Ovaj pristup je poziv na razumijevanje i učenje osnova koda koje su temeljne za stvaranje igara te također ostali aspekti razvoja poput izrade dokumentacije testiranja dizajniranja levela te likova i slično. Igra je implementirana tako da prikazuje mogućnosti odnosno jednostavnost korištenja TIC okruženja za akademske svrhe.
 
-## Igranje
+## 2. Igranje
 
 U ovom dijelu opisuju se osnovne mehanike igre sa svojim ključnim mehanizmima. Također biti će riječi o cijeloj progresiji igre kakao igrač može rješavati izazove putem kojih dobiva nagrade za napredovanje u igri rješavanje nadolaećih izazova. Ukratko će se opisati i korisničko sučelje odabir dizajna i sveukupno korisničko iskustvo.
 
-### Mehanike igre
+### 2.1. Mehanike igre
 - **Hodanje**  
 Lik se može kretati lijevo i desno.  
 Kontrole za hodanje: Tipke za smjer (A/D)  
@@ -80,7 +81,7 @@ Lik automatski mijenja pušku kada prođe preko nove puške na tlu.
 Lik također može mijenjati pušku (tipka E) mogu se mijenjati samo one puške koje je lik do sada skupio  
 Mehanika promjene: Detekcija sudara s novom puškom automatsko preuzimanje nove puške.  
 
-### Progresija igre
+### 2.2. Progresija igre
 Ovaj podnaslov opisuje kako igrač napreduje kroz različite faze igre uključujući strukturu razina povećanje poteškoća i mehanike koje utječu na napredovanje. 
 
 - **Razine**  
@@ -90,114 +91,110 @@ Kako igrač ostvaruje napredak u igri tako može i prikupiti i bolje oružje koj
 - **Život**  
 Igrač započinje igru s 5 života gubljenje svih života vraća igrača na prvi level.
 
-### Izazovi i nagrade
+### 2.3. Izazovi i nagrade
 U ovoj sekciji opisuje se kako igra koristi izazove da bi zadržala interes igrača i kako nagrade pružaju poticaj za napredovanje. Fokus je na različitim tipovima izazova kako se oni povećavaju i koje nagrade igrač može očekivati za uspješno savladavanje istih.
 
 - **Izazovi**  
 Prepreke kao što su šiljci i područja sa lavom oduzimaju sav život igraču ako dođe u koliziju s njima. Igrač mora pažljivo izbjegavati ove opasnosti skakanjem i planiranjem kretanja.  
-Također postoje robotski stražari koji mogu pucati na igrača i nanijeti mu štetu. Dolazak u koliziju s neprijateljem isto nanosi štetu igraču. Neprijatelji postaju progresivno jači svakom novom razinom što ih čini težim za poraziti i izbjeći.
+Također postoje robotski stražari koji mogu pucati na igrača i nanijeti mu štetu. Dolazak u koliziju s neprijateljem isto nanosi štetu igraču. Neprijatelji postaju progresivno jači svakom novom razinom što ih čini težim za poraziti.  
 - **Nagrade**  
-Igrač prelazi u sljedeću razinu ili svijet nakon uspješno završenih zadataka ili savladanih prepreka. Novi leveli uvode svježe izazove i dodatnu dinamiku čime se igra održava zanimljivom i angažirajućom. Također sakupljanje i otključavanje jačeg oružja nagrađuje vještinu igrača i omogućava lakše savladavanje budućih prepreka.
+Završavanje svake razine dodjeljuje igraču bodove.  
+Na nekim mjestima mogu se pronaći skriveni bonusi koji omogućavaju igraču bolje oružje ili dodatne bodove.  
+Nagrade su dizajnirane tako da igrača motiviraju za nastavak igranja. Dobivanje boljeg oružja nagrađuje vještinu igrača i omogućava lakše savladavanje budućih prepreka.
 
-### Sučelje i korisničko iskustvo
-Korisničko sučelje igra ključnu ulogu u stvaranju pozitivnog iskustva za igrača. Ova sekcija pokriva sve aspekte dizajna korisničkog sučelja i općeg korisničkog iskustva, uključujući smještaj HUD elemenata, navigaciju kroz izbornike i opću estetsku privlačnost igre.
+### 2.4. Sučelje i korisničko iskustvo
+Korisničko sučelje igra ključnu ulogu u stvaranju pozitivnog iskustva za igrača. Ova sekcija pokriva sve aspekte dizajna korisničkog sučelja i općeg korisničkog iskustva uključujući smještaj HUD elemenata navigaciju kroz izbornike i opću estetsku privlačnost igre.
 
 - **Korisničko sučelje (UI)**  
-Sučelje igre je jednostavno i intuitivno, prikazuje sve potrebne informacije bez ometanja igrača. Uključuje prikaz života, trenutnog oružja, municije i skora.  
-Navigacija kroz izbornike je jednostavna i logična, omogućavajući igračima brz i lagan pristup opcijama igre i informacijama.
+Sučelje igre je jednostavno i intuitivno prikazuje sve potrebne informacije bez ometanja igrača. Uključuje prikaz života trenutnog oružja municije i skora.  
+Navigacija kroz izbornike je jednostavna i logična omogućavajući igračima brz i lagan pristup opcijama igre i informacijama.
 - **Korisničko iskustvo (UX)**  
-Igra je dizajnirana tako da pruža ugodno i zadovoljavajuće iskustvo igranja. Svi aspekti igre, od mehanike do vizuala i zvuka, usklađeni su kako bi igraču pružili cjelovito i uravnoteženo iskustvo.
+Igra je dizajnirana tako da pruža ugodno i zadovoljavajuće iskustvo igranja. Svi aspekti igre od mehanike do vizuala i zvuka usklađeni su kako bi igraču pružili cjelovito i uravnoteženo iskustvo.
 
-## Priča i okružje
+## 3. Priča i okružje
 U ovom dijelu opisuju se postavke svijeta i likovi unutar igre. Fokus je na priči koja se odvija u pozadini igre i kako ona doprinosi općem osjećaju uronjenosti u svijet igre.
 
-### Postavke svijeta
-Svijet igre je smješten u distopijski cyberpunk univerzum. Veliki gradovi preplavljeni su neonima i visokim tehnologijama, ali također su ispunjeni opasnostima i skrivenim prijetnjama. Igrači istražuju ovaj složeni svijet kroz različite razine koje prikazuju različite aspekte i lokacije unutar njega.
+### 3.1. Postavke svijeta
+Svijet igre je smješten u distopijski cyberpunk univerzum. Veliki gradovi preplavljeni su neonima i visokim tehnologijama ali također su ispunjeni opasnostima i skrivenim prijetnjama. Igrači istražuju ovaj složeni svijet kroz različite razine koje prikazuju različite aspekte i lokacije unutar njega.
 
-### Likovi
-Glavni lik je hrabri buntovnik koji se bori protiv korumpiranih sila koje vladaju svijetom. Ostali likovi uključuju neprijatelje, saveznike i neutralne NPC-e koji igraju različite uloge unutar priče i gameplaya.
+### 3.2. Likovi
+Glavni lik je hrabri buntovnik koji se bori protiv korumpiranih sila koje vladaju svijetom. Ostali likovi uključuju neprijatelje saveznike i neutralne NPC-e koji igraju različite uloge unutar priče i gameplaya.
 
-## Vizuali
-Ovaj dio pokriva vizualni stil igre, uključujući dizajn likova, okruženja i drugih grafičkih elemenata. Fokus je na stvaranju koherentnog i estetski privlačnog vizualnog identiteta igre.
+## 4. Vizuali
+Ovaj dio pokriva vizualni stil igre uključujući dizajn likova okruženja i drugih grafičkih elemenata. Fokus je na stvaranju koherentnog i estetski privlačnog vizualnog identiteta igre.
 
-### Vizualni stil
-Igra koristi retro 2D pixel art stil koji evocira estetiku klasičnih igara iz osamdesetih i devedesetih godina. Boje su živopisne i kontrastne, s naglaskom na neon nijanse koje naglašavaju cyberpunk atmosferu.
+### 4.1. Vizualni stil
+Igra koristi retro 2D pixel art stil koji evocira estetiku klasičnih igara iz osamdesetih i devedesetih godina. Boje su živopisne i kontrastne s naglaskom na neon nijanse koje naglašavaju cyberpunk atmosferu.
 
-### Dizajn likova
+### 4.2. Dizajn likova
 Likovi su dizajnirani s pažnjom na detalje kako bi se istaknuli unutar svijeta igre. Glavni lik ima prepoznatljiv izgled koji ga razlikuje od ostalih NPC-a i neprijatelja. Svaki lik ima jedinstvenu siluetu i boje koje olakšavaju prepoznavanje tijekom igranja.
 
-### Dizajn okružja
-Okruženja su raznolika i bogata detaljima, prikazujući različite aspekte cyberpunk svijeta. Svaka razina ima svoj jedinstveni vizualni identitet, ali svi dijele zajedničke elemente koji doprinose koherentnosti svijeta igre.
+### 4.3. Dizajn okružja
+Okruženja su raznolika i bogata detaljima prikazujući različite aspekte cyberpunk svijeta. Svaka razina ima svoj jedinstveni vizualni identitet ali svi dijele zajedničke elemente koji doprinose koherentnosti svijeta igre.
 
-## Zvuk i glazba
+## 5. Zvuk i glazba
 Zvuk i glazba igraju ključnu ulogu u stvaranju atmosfere igre. Ova sekcija opisuje zvučne efekte i glazbu koja prati igru te kako oni doprinose ukupnom iskustvu.
 
-### Zvučni efekti
+### 5.1. Zvučni efekti
 Zvukovi u igri uključuju sve od pucnjeva i eksplozija do ambijentalnih zvukova okruženja. Svi zvučni efekti su pažljivo odabrani i sinkronizirani s akcijama u igri kako bi pružili realistično i imerzivno iskustvo.
 
-### Glazba
-Glazba u igri prati akciju i mijenja se ovisno o situaciji. Uključuje energične skladbe tijekom borbi i napetih situacija, te smirenije melodije tijekom istraživanja i manje intenzivnih trenutaka.
+### 5.2. Glazba
+Glazba u igri prati akciju i mijenja se ovisno o situaciji. Uključuje energične skladbe tijekom borbi i napetih situacija te smirenije melodije tijekom istraživanja i manje intenzivnih trenutaka.
 
-## Tehnički opis
-Ovaj dio opisuje tehničke aspekte igre, uključujući korištene tehnologije, platforme za koje je igra dostupna i sustavske zahtjeve.
+## 6. Tehnički opis
+Ovaj dio opisuje tehničke aspekte igre uključujući korištene tehnologije platforme za koje je igra dostupna i sustavske zahtjeve.
 
-### Stroj igre
-Igra je razvijena korištenjem TIC-80 konzole, što omogućava jednostavno programiranje i kreiranje retro stil igara.
+### 6.1. Stroj igre
+Igra je razvijena korištenjem TIC-80 konzole što omogućava jednostavno programiranje i kreiranje retro stil igara.
 
-### Platforme
-Igra je dostupna za Windows, Mac i Linux platforme.
+### 6.2. Platforme
+Igra je dostupna za Windows Mac i Linux platforme.
 
-### Sustavski zahtjevi
-Minimalni zahtjevi:
-- OS: Windows 7/8/10, MacOS, Linux
-- Procesor: Intel Core 2 Duo
-- Memorija: 2 GB RAM
-- Grafika: Intel HD Graphics 3000
-- DirectX: Verzija 9.0
-- Pohrana: 500 MB slobodnog prostora
+### 6.3. Sustavski zahtjevi
+#### Minimalni zahtjevi:
+| **OS**       | **Procesor**       | **Memorija** | **Grafika**             | **DirectX** | **Pohrana**       |
+|--------------|--------------------|--------------|-------------------------|-------------|-------------------|
+| Windows 7/8/10 | Intel Core 2 Duo  | 2 GB RAM     | Intel HD Graphics 3000  | Verzija 9.0 | 500 MB slobodnog prostora |
 
-Preporučeni zahtjevi:
-- OS: Windows 10, MacOS, Linux
-- Procesor: Intel Core i5
-- Memorija: 4 GB RAM
-- Grafika: Nvidia GeForce GTX 660
-- DirectX: Verzija 11
-- Pohrana: 1 GB slobodnog prostora
+#### Preporučeni zahtjevi:
+| **OS**       | **Procesor**       | **Memorija** | **Grafika**             | **DirectX** | **Pohrana**       |
+|--------------|--------------------|--------------|-------------------------|-------------|-------------------|
+| Windows 10   | Intel Core i5      | 4 GB RAM     | Nvidia GeForce GTX 660  | Verzija 11  | 1 GB slobodnog prostora   |
 
-## Plan razvoja
-Ova sekcija obuhvaća plan razvoja igre, ključne točke u razvoju, proračun i analizu rizika.
+## 7. Plan razvoja
+Ova sekcija obuhvaća plan razvoja igre ključne točke u razvoju proračun i analizu rizika.
 
-### Ključne točke
+### 7.1. Ključne točke
 - **Alpha verzija:** Testiranje osnovnih mehanika igre.
-- **Beta verzija:** Dodavanje svih sadržaja i funkcionalnosti, početak testiranja bugova.
+- **Beta verzija:** Dodavanje svih sadržaja i funkcionalnosti početak testiranja bugova.
 - **Release kandidat:** Završno testiranje i poliranje igre prije konačnog izdanja.
 
-### Pregled proračuna
-Proračun obuhvaća troškove razvoja, uključujući plaće, opremu, softver, marketing i druge povezane troškove.
+### 7.2. Pregled proračuna
+Proračun obuhvaća troškove razvoja uključujući plaće opremu softver marketing i druge povezane troškove.
 
-### Analiza rizika
-Analiza potencijalnih rizika u razvoju igre i strategije za njihovo ublažavanje, uključujući tehničke probleme, financijske rizike i rizike vezane uz tim.
+### 7.3. Analiza rizika
+Analiza potencijalnih rizika u razvoju igre i strategije za njihovo ublažavanje uključujući tehničke probleme financijske rizike i rizike vezane uz tim.
 
-## Marketing i monetizacija
+## 8. Marketing i monetizacija
 Ova sekcija pokriva marketinšku strategiju i plan monetizacije igre.
 
-### Marketinška strategija
-Plan uključuje promociju igre putem društvenih mreža, gaming portala, recenzija i suradnje s influencerima.
+### 8.1. Marketinška strategija
+Plan uključuje promociju igre putem društvenih mreža gaming portala recenzija i suradnje s influencerima.
 
-### Strategija monetizacije
+### 8.2. Strategija monetizacije
 Igra će biti dostupna kao jednokratna kupnja s mogućnošću dodatnih DLC sadržaja u budućnosti.
 
-## Dodaci
-Ova sekcija uključuje dodatne informacije kao što su reference, izvori i licence, riječnik pojmova te dnevnik promjena.
+## 9. Dodaci
+Ova sekcija uključuje dodatne informacije kao što su reference izvori i licence riječnik pojmova te dnevnik promjena.
 
-### Reference
+### 9.1. Reference
 Reference korištene tijekom razvoja igre i pisanja dokumentacije.
 
-### Izvori i licence
-Informacije o korištenim izvorima i licencama za grafiku, zvuk i ostale resurse.
+### 9.2. Izvori i licence
+Informacije o korištenim izvorima i licencama za grafiku zvuk i ostale resurse.
 
-### Riječnik
+### 9.3. Riječnik
 Pojmovnik korištenih termina u dokumentaciji.
 
-### Dnevnik promjena
+### 9.4. Dnevnik promjena
 Zapis svih promjena i ažuriranja napravljenih tijekom razvoja igre.
