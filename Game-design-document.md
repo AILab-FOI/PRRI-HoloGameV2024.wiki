@@ -1,6 +1,6 @@
-# Neon Escape v0.1
+# 1. Neon Escape v0.1
 
-## Projektni tim:
+## 1.1. Projektni tim:
 Magdalena Markovinović  
 Niko Lončar  
 David Matijanić  
@@ -17,7 +17,7 @@ Toni Ivanović
 
 Varaždin, Travanj 2024.
 
-## Sadržaj
+## 1.2. Sadržaj
 1. [Sažetak](#1-sažetak)
 2. [Igranje](#2-igranje)
     - [Mehanike igre](#21-mehanike-igre)
@@ -51,56 +51,61 @@ Varaždin, Travanj 2024.
     - [Riječnik](#93-riječnik)
     - [Dnevnik promjena](#94-dnevnik-promjena)
 
-## 1. Sažetak
+# 1. Sažetak
 
-Projekt igre koji se razvija predstavlja izuzetnu sinergiju klasičnog 2D platformera i akcijskog cyberpunk žanra oživljen kroz estetiku i tehnologiju osamdesetih i devedesetih godina. Igrači se uranjaju u svijet budućnosti gdje tehnologija preplavljuje društvo. Svaki level je posebno dizajniran kako bi pružio jedinstvene izazove i napredak u vidu oružja i ostali tehnologija dok igrači navigiraju kroz složene platforme u borbi s neprijateljima izbjegavajući opasnosti i želji za napretkom odnosnom dostizanje nove razine.
+Projekt igre koji se razvija predstavlja izuzetnu sinergiju klasičnog 2D platformera i akcijskog cyberpunk žanra oživljen kroz estetiku i tehnologiju osamdesetih i devedesetih godina. Igrači se uranjaju u svijet budućnosti gdje tehnologija preplavljuje društvo. Svaki level je posebno dizajniran kako bi pružio jedinstvene izazove i napredak u vidu oružja i ostalih tehnologija dok igrači navigiraju kroz složene platforme u borbi s neprijateljima izbjegavajući opasnosti i želji za napretkom odnosnom dostizanje nove razine.
 
 Ciljana publika ovog projekta proširuje se od ljubitelja retro igara koji će uživati u nostalgičnom povratku na klasični gameplay do novih generacija igrača koji traže svježa i inovativna igračka iskustva. Edukativni aspekt igre je suptilan ali značajan. Igra ne samo da služi kao sredstvo zabave već i kao platforma za učenje odnosno kritičko promišljanje i smišljanja najbolje taktike za dostizanje napredaka. Koncepti kao što su tehnologije i okruženje Cyberpunka ulijeva dozu znatiželje za igrače koju su se susretali s tom igrom te žele vidjeti neke reference kako je tim od 13 ljudi odradio jedna projekt s tom tematikom na drugačiji način nego u originalu.
 
 Jedinstvenost ovog projekta leži u njegovom dvostrukom pristupu a to su kao sredstvu zabave i kao edukativnom alatu. Igra je razvijena unutar TIC-80 konzole odavanjem počasti retro igraćim sustavima i pružanjem platforme koja je istovremeno intuitivna i pristupačna za programiranje na nekoj fakultetskoj razini budući da se većina razvojnog tima nikada nije susrela s razvojem video igre. Ovaj pristup je poziv na razumijevanje i učenje osnova koda koje su temeljne za stvaranje igara te također ostali aspekti razvoja poput izrade dokumentacije testiranja dizajniranja levela te likova i slično. Igra je implementirana tako da prikazuje mogućnosti odnosno jednostavnost korištenja TIC okruženja za akademske svrhe.
 
-## 2. Igranje
+# 2. Igranje
 
-U ovom dijelu opisuju se osnovne mehanike igre sa svojim ključnim mehanizmima. Također biti će riječi o cijeloj progresiji igre kakao igrač može rješavati izazove putem kojih dobiva nagrade za napredovanje u igri rješavanje nadolaećih izazova. Ukratko će se opisati i korisničko sučelje odabir dizajna i sveukupno korisničko iskustvo.
+U ovom dijelu opisuju se osnovne mehanike igre sa svojim ključnim mehanizmima. Također biti će riječi o cijeloj progresiji igre kakao igrač može rješavati izazove putem kojih dobiva nagrade za napredovanje u igri rješavanje nadolazećih izazova. Ukratko će se opisati i korisničko sučelje odabir dizajna i sveukupno korisničko iskustvo.
 
-### 2.1. Mehanike igre
+## 2.1. Mehanike igre
 - **Hodanje**  
-Lik se može kretati lijevo i desno.  
-Kontrole za hodanje: Tipke za smjer (A/D)  
+  Lik se može kretati lijevo i desno.  
+  Kontrole za hodanje: Tipke za smjer (A/D)  
 - **Skakanje**  
-Lik može skočiti na višu platformu ili preko prepreka.  
-Kontrola za skakanje: Tipka za skok (tipka SPACE)  
+  Lik može skočiti na višu platformu ili preko prepreka.  
+  Kontrola za skakanje: Tipka za skok (tipka SPACE)  
 - **Penjanje po ljestvama**  
-Lik može koristiti ljestve za penjanje gore ili dolje.  
-Kontrole za penjanje: Tipke za smjer gore/dolje (tipke W/S)  
+  Lik može koristiti ljestve za penjanje gore ili dolje.  
+  Kontrole za penjanje: Tipke za smjer gore/dolje (tipke W/S)  
 - **Pucanje**  
-Lik može ispaljivati metke prema neprijateljima.  
-Kontrola za pucanje: Tipka za pucanje (tipka F)  
+  Lik može ispaljivati metke prema neprijateljima.  
+  Kontrola za pucanje: Tipka za pucanje (tipka F)  
 - **Mijenjanje puške**  
-Lik automatski mijenja pušku kada prođe preko nove puške na tlu.  
-Lik također može mijenjati pušku (tipka E) mogu se mijenjati samo one puške koje je lik do sada skupio  
-Mehanika promjene: Detekcija sudara s novom puškom automatsko preuzimanje nove puške.  
+  Lik automatski mijenja pušku kada prođe preko nove puške na tlu.  
+  Lik također može mijenjati pušku (tipka E) mogu se mijenjati samo one puške koje je lik do sada skupio  
+  Mehanika promjene: Detekcija sudara s novom puškom automatsko preuzimanje nove puške.  
 
-### 2.2. Progresija igre
+## 2.2. Progresija igre
 Ovaj podnaslov opisuje kako igrač napreduje kroz različite faze igre uključujući strukturu razina povećanje poteškoća i mehanike koje utječu na napredovanje. 
 
 - **Razine**  
-Igra sadrži 4 razine. Prva razina ne sadrži prepreke već služi kao tutorial igraču kako bi naučio osnovne mehanike. Ostale tri razine postaju progresivno sve teže kada je u pitanju izbjegavanje i jačina samog neprijatelja.
+  Igra sadrži 4 razine. Prva razina ne sadrži prepreke već služi kao tutorial igraču kako bi naučio osnovne mehanike. Ostale tri razine postaju progresivno sve teže kada je u pitanju izbjegavanje i jačina samog neprijatelja.
 - **Oružje i neprijatelji**  
-Kako igrač ostvaruje napredak u igri tako može i prikupiti i bolje oružje koje je jače od prethodnih. Neprijatelji također postaju jači na svakoj razini te ih je teže izbjeći što čini svaku razinu težom od prethodne.
+  Kako igrač ostvaruje napredak u igri tako može i prikupiti i bolje oružje koje je jače od prethodnih. Neprijatelji također postaju jači na svakoj razini te ih je teže izbjeći što čini svaku razinu težom od prethodne.
 - **Život**  
-Igrač započinje igru s 5 života gubljenje svih života vraća igrača na prvi level.
+  Igrač započinje igru s 5 života gubljenje svih života vraća igrača na prvi level.
 
-### 2.3. Izazovi i nagrade
+## 2.3. Izazovi i nagrade
 U ovoj sekciji opisuje se kako igra koristi izazove da bi zadržala interes igrača i kako nagrade pružaju poticaj za napredovanje. Fokus je na različitim tipovima izazova kako se oni povećavaju i koje nagrade igrač može očekivati za uspješno savladavanje istih.
 
 - **Izazovi**  
-Prepreke kao što su šiljci i područja sa lavom oduzimaju sav život igraču ako dođe u koliziju s njima. Igrač mora pažljivo izbjegavati ove opasnosti skakanjem i planiranjem kretanja.  
-Također postoje robotski stražari koji mogu pucati na igrača i nanijeti mu štetu. Dolazak u koliziju s neprijateljem isto nanosi štetu igraču. Neprijatelji postaju progresivno jači svakom novom razinom što ih čini težim za poraziti.  
-- **Nagrade**  
-Završavanje svake razine dodjeljuje igraču bodove.  
-Na nekim mjestima mogu se pronaći skriveni bonusi koji omogućavaju igraču bolje oružje ili dodatne bodove.  
-Nagrade su dizajnirane tako da igrača motiviraju za nastavak igranja. Dobivanje boljeg oružja nagrađuje vještinu igrača i omogućava lakše savladavanje budućih prepreka.
+  Prepreke kao što su šiljci i područja sa lavom oduzimaju sav život igraču ako dođe u koliziju s njima. Igrač mora pažljivo izbjegavati ove opasnosti skakanjem i planiranjem kretanja.  
+  Također postoje robotski stražari koji mogu pucati na igrača i nanijeti mu štetu. Dolazak u koliziju s neprijateljem isto nanosi štetu igraču. Neprijatelji postaju progresivno jači svakom novom razinom, što ih čini težim za poraziti i izbjeći.
+
+- **Nagrade** 
+Igrač prelazi u sljedeću razinu ili svijet nakon uspješno završenih zadataka ili savladanih prepreka. Novi leveli uvode svježe izazove i dodatnu dinamiku, čime se igra održava zanimljivom i angažirajućom. Također, sakupljanje i otključavanje jačeg oružja omogućava igraču učinkovitije borbe protiv snažnijih neprijatelja u višim razinama. 
+
+
+
+
+
+
 
 ### 2.4. Sučelje i korisničko iskustvo
 Korisničko sučelje igra ključnu ulogu u stvaranju pozitivnog iskustva za igrača. Ova sekcija pokriva sve aspekte dizajna korisničkog sučelja i općeg korisničkog iskustva uključujući smještaj HUD elemenata navigaciju kroz izbornike i opću estetsku privlačnost igre.
@@ -151,15 +156,7 @@ Igra je razvijena korištenjem TIC-80 konzole što omogućava jednostavno progra
 Igra je dostupna za Windows Mac i Linux platforme.
 
 ### 6.3. Sustavski zahtjevi
-#### Minimalni zahtjevi:
-| **OS**       | **Procesor**       | **Memorija** | **Grafika**             | **DirectX** | **Pohrana**       |
-|--------------|--------------------|--------------|-------------------------|-------------|-------------------|
-| Windows 7/8/10 | Intel Core 2 Duo  | 2 GB RAM     | Intel HD Graphics 3000  | Verzija 9.0 | 500 MB slobodnog prostora |
 
-#### Preporučeni zahtjevi:
-| **OS**       | **Procesor**       | **Memorija** | **Grafika**             | **DirectX** | **Pohrana**       |
-|--------------|--------------------|--------------|-------------------------|-------------|-------------------|
-| Windows 10   | Intel Core i5      | 4 GB RAM     | Nvidia GeForce GTX 660  | Verzija 11  | 1 GB slobodnog prostora   |
 
 ## 7. Plan razvoja
 Ova sekcija obuhvaća plan razvoja igre ključne točke u razvoju proračun i analizu rizika.
@@ -170,7 +167,19 @@ Ova sekcija obuhvaća plan razvoja igre ključne točke u razvoju proračun i an
 - **Release kandidat:** Završno testiranje i poliranje igre prije konačnog izdanja.
 
 ### 7.2. Pregled proračuna
-Proračun obuhvaća troškove razvoja uključujući plaće opremu softver marketing i druge povezane troškove.
+
+| Vrsta troška | Mjeseci | 1. | 2. | 3. | 4. | Ukupno |
+|---|---|---|---|---|---|---|
+| Plaće i nadoknade | Razvoj | 22.700 | 22.700 | 22.700 | 22.700 | 90.800 |
+| | Umjetnici/dizajneri | 25.600 | 25.600 | 25.600 | 25.600 | 102.400 |
+| Ukupno | | 48.300 | 48.300 | 48.300 | 48.300 | 190.200 |
+| Operativni troškovi | Računala i oprema | 4.000 | 4.000 | 4.000 | 4.000 | 16.000 |
+| | Marketing | 10.000 | 10.000 | 10.000 | 10.000 | 40.000 |
+| | Ukupno | 14.000 | 14.000 | 14.000 | 14.000 | 56.000 |
+| Dodatni troškovi | Pravni troškovi | 1.500 | 1.500 | 1.500 | 1.500 | 6.000 |
+| | Ukupno | 1.500 | 1.500 | 1.500 | 1.500 | 6.000 |
+| Ukupni troškovi | | 63.800 | 63.800 | 63.800 | 63.800 | 252.200 |
+
 
 ### 7.3. Analiza rizika
 Analiza potencijalnih rizika u razvoju igre i strategije za njihovo ublažavanje uključujući tehničke probleme financijske rizike i rizike vezane uz tim.
