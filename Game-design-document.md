@@ -237,4 +237,16 @@ Informacije o korištenim izvorima i licencama za grafiku zvuk i ostale resurse.
 Pojmovnik korištenih termina u dokumentaciji.
 
 ### 9.4. Dnevnik promjena
-Zapis svih promjena i ažuriranja napravljenih tijekom razvoja igre.
+| **Datum promjene** | **Ime i prezime**   | **Promjena**                 |
+|----------------|-------------------------|------------------------------|
+| 10.4.2024.     | Magdalena Markovinović  | Kreiran dokument             |
+| 18.4.2024.     | Magdalena Markovinović  | Unos naslova i podnaslova    |
+| 22.4.2024.     | Marko Posavec           | Priča i okružje              |
+| 22.4.2024.     | Marko Posavec           | Plan razvoja                 |
+| 23.4.2024.     | Marin Orejaš            | Stroj igre                   |
+| 23.4.2024.     | Marin Orejaš            | Sažetak                      |
+| 6.5.2024.      | Marin Orejaš            | Marketing i monetizacija     |
+| 17.5.2025.     | Ilan Blažek             | Zvuk i glazba                |
+| 16.6.2024.     | Marko Posavec           | Igranje                      |
+| 16.6.2024.     | Vito Petrinjak          | Vizualni efekti              |
+| 17.6.2024.     | Marin Orejaš            | Dodaci                       |
