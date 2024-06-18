@@ -1,6 +1,6 @@
-# 1. Neon Escape v0.1
+# Neon Escape v0.1
 
-## 1.1. Projektni tim:
+## Projektni tim:
 - Magdalena Markovinović  
 - Niko Lončar  
 - David Matijanić  
