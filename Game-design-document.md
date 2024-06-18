@@ -53,11 +53,11 @@ Varaždin, Travanj 2024.
 
 # 1. Sažetak
 
-Projekt igre koji se razvija predstavlja izuzetnu sinergiju klasičnog 2D platformera i akcijskog cyberpunk žanra oživljen kroz estetiku i tehnologiju osamdesetih i devedesetih godina. Igrači se uranjaju u svijet budućnosti gdje tehnologija preplavljuje društvo. Svaki level je posebno dizajniran kako bi pružio jedinstvene izazove i napredak u vidu oružja i ostalih tehnologija dok igrači navigiraju kroz složene platforme u borbi s neprijateljima izbjegavajući opasnosti i želji za napretkom odnosnom dostizanje nove razine.
+Projekt igre koji se razvija predstavlja izuzetnu sinergiju klasičnog 2D platformera i akcijskog cyberpunk žanra, oživljen kroz estetiku i tehnologiju osamdesetih i devedesetih godina. Igrači se uranjaju u svijet budućnosti, gdje tehnologija preplavljuje društvo. Svaki level je posebno dizajniran kako bi pružio jedinstvene izazove i napredak u vidu oružja i ostali tehnologija, dok igrači navigiraju kroz složene platforme u borbi s neprijateljima, izbjegavajući opasnosti i želji za napretkom odnosnom dostizanje nove razine.
 
-Ciljana publika ovog projekta proširuje se od ljubitelja retro igara koji će uživati u nostalgičnom povratku na klasični gameplay do novih generacija igrača koji traže svježa i inovativna igračka iskustva. Edukativni aspekt igre je suptilan ali značajan. Igra ne samo da služi kao sredstvo zabave već i kao platforma za učenje odnosno kritičko promišljanje i smišljanja najbolje taktike za dostizanje napredaka. Koncepti kao što su tehnologije i okruženje Cyberpunka ulijeva dozu znatiželje za igrače koju su se susretali s tom igrom te žele vidjeti neke reference kako je tim od 13 ljudi odradio jedna projekt s tom tematikom na drugačiji način nego u originalu.
+Ciljana publika ovog projekta proširuje se od ljubitelja retro igara, koji će uživati u nostalgičnom povratku na klasični gameplay, do novih generacija igrača koji traže svježa i inovativna igračka iskustva. Edukativni aspekt igre je suptilan, ali značajan. Igra ne samo da služi kao sredstvo zabave već i kao platforma za učenje odnosno kritičko promišljanje i smišljanja najbolje taktike za dostizanje napredaka. Koncepti kao što su tehnologije i okruženje Cyberpunka ulijeva dozu znatiželje za igrače koju su se susretali s tom igrom te žele vidjeti neke reference kako je tim od 13 ljudi odradio jedna projekt s tom tematikom na drugačiji način nego u originalu.
 
-Jedinstvenost ovog projekta leži u njegovom dvostrukom pristupu a to su kao sredstvu zabave i kao edukativnom alatu. Igra je razvijena unutar TIC-80 konzole odavanjem počasti retro igraćim sustavima i pružanjem platforme koja je istovremeno intuitivna i pristupačna za programiranje na nekoj fakultetskoj razini budući da se većina razvojnog tima nikada nije susrela s razvojem video igre. Ovaj pristup je poziv na razumijevanje i učenje osnova koda koje su temeljne za stvaranje igara te također ostali aspekti razvoja poput izrade dokumentacije testiranja dizajniranja levela te likova i slično. Igra je implementirana tako da prikazuje mogućnosti odnosno jednostavnost korištenja TIC okruženja za akademske svrhe.
+Jedinstvenost ovog projekta leži u njegovom dvostrukom pristupu, a to su kao sredstvu zabave i kao edukativnom alatu. Igra je razvijena unutar TIC-80 konzole, odavanjem počasti retro igraćim sustavima i pružanjem platforme koja je istovremeno intuitivna i pristupačna za programiranje na nekoj fakultetskoj razini, budući da se većina razvojnog tima nikada nije susrela s razvojem video igre. Ovaj pristup je poziv na razumijevanje i učenje osnova koda koje su temeljne za stvaranje igara te također, ostali aspekti razvoja poput izrade dokumentacije, testiranja, dizajniranja levela te likova i slično. Igra je implementirana tako da prikazuje mogućnosti odnosno jednostavnost korištenja TIC okruženja za akademske svrhe.
 
 # 2. Igranje
 
@@ -82,7 +82,7 @@ U ovom dijelu opisuju se osnovne mehanike igre sa svojim ključnim mehanizmima. 
   Mehanika promjene: Detekcija sudara s novom puškom automatsko preuzimanje nove puške.  
 
 ## 2.2. Progresija igre
-Ovaj podnaslov opisuje kako igrač napreduje kroz različite faze igre uključujući strukturu razina povećanje poteškoća i mehanike koje utječu na napredovanje. 
+Ovaj podnaslov opisuje kako igrač napreduje kroz različite faze igre, uključujući strukturu razina povećanje poteškoća i mehanike koje utječu na napredovanje. 
 
 - **Razine**  
   Igra sadrži 4 razine. Prva razina ne sadrži prepreke već služi kao tutorial igraču kako bi naučio osnovne mehanike. Ostale tri razine postaju progresivno sve teže kada je u pitanju izbjegavanje i jačina samog neprijatelja.
