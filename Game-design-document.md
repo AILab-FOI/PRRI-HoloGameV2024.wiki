@@ -130,22 +130,29 @@ Svijet videoigre smješten je u futuristički ambijent. Glavni junak započinje 
 Glavni lik videoigre je Triden, običan radnik koji postaje heroj otpora. Triden je hrabar i odlučan, sposoban suprostaviti se moćnoj korporaciji kako bi zaštitio slobodu i istinu. Njegove vještine skakanja i brzina čine ga neustrašivim u bijegu od stražara koji ga pokušavaju spriječiti te izazovima koje mu postavlja okolina. 
 
 ## 4. Vizuali
-Ovaj dio pokriva vizualni stil igre uključujući dizajn likova okruženja i drugih grafičkih elemenata. Fokus je na stvaranju koherentnog i estetski privlačnog vizualnog identiteta igre.
+U ovom poglavlju, istražujemo estetiku i dizajn koji oblikuju svijet igre. Analiziramo vizualni stil, od umjetničke inspiracije do opisa okruženja i glavnih likova, istražujući kako ti elementi zajedno stvaraju jedinstvenu atmosferu i doživljaj igre.
 
 ### 4.1. Vizualni stil
-Igra koristi retro 2D pixel art stil koji evocira estetiku klasičnih igara iz osamdesetih i devedesetih godina. Boje su živopisne i kontrastne s naglaskom na neon nijanse koje naglašavaju cyberpunk atmosferu.
+Vizualni stil igre "Neon Escape" osmišljen je da ovjekovječuje estetiku cyberpunk žanra. Inspiracija dolazi iz klasičnih 2D platformera iz 80-ih i 90-ih godina, s modernim pomakom prema detaljnijim i bogatijim grafičkim prikazima. Igre iz ovog razdoblja karakteriziraju jarke boje i kontrasti, koje su ovdje kombinirane s futurističkim dizajnom kako bi se stvorila dinamično i vizualno privlačno okruženje.
 
 ### 4.2. Dizajn likova
-Likovi su dizajnirani s pažnjom na detalje kako bi se istaknuli unutar svijeta igre. Glavni lik ima prepoznatljiv izgled koji ga razlikuje od ostalih NPC-a i neprijatelja. Svaki lik ima jedinstvenu siluetu i boje koje olakšavaju prepoznavanje tijekom igranja.
+Glavni lik, Triden, dizajniran je na jednostavan način sa stiliziranim radničkim odijelom. Dizajn uključuje i puške koje aludiraju na njegovu borbu protiv tehnološki naprednih neprijatelja, pružajući igračima osjećaj snage i spremnosti za suočavanje s izazovima.
+Neprijatelji su robotske prirode, dizajnirani s elementima industrijskih strojeva i oružja. Njihov dizajn je jednostavan, ali svaki neprijatelj ima specifične karakteristike koje ga čine jedinstvenim. Osim robota, prisutni su i statični "neprijatelji" poput smrtonosnih šiljaka i lave, što dodatno doprinosi opasnom okruženju.
 
 ### 4.3. Dizajn okružja
-Okruženja su raznolika i bogata detaljima prikazujući različite aspekte cyberpunk svijeta. Svaka razina ima svoj jedinstveni vizualni identitet ali svi dijele zajedničke elemente koji doprinose koherentnosti svijeta igre.
+Okruženje igre smješteno je u futurističku tvornicu čipova korporacije "Nova Tech". Tvornica je prikazana kao struktura ispunjena strojevima i različitim industrijskim elementima. Platforme i ljestve su ključni elementi dizajna okruženja, omogućujući igraču da se kreće kroz različite razine tvornice. Svaka razina ima jedinstvene izazove i prepreke koje igrač mora savladati, doprinoseći sveukupnoj dinamici igre.
 
 ## 5. Zvuk i glazba
-Zvuk i glazba igraju ključnu ulogu u stvaranju atmosfere igre. Ova sekcija opisuje zvučne efekte i glazbu koja prati igru te kako oni doprinose ukupnom iskustvu.
+U ovom poglavlju istražujemo audiosferu igre, od zvučnih efekata koji oblikuju svijet igre do opisa glazbenog stila i tema. Otkrivamo kako zvuk i glazba doprinose atmosferi i emocionalnoj dubini igraćeg iskustva u našoj igri.
 
 ### 5.1. Zvučni efekti
-Zvukovi u igri uključuju sve od pucnjeva i eksplozija do ambijentalnih zvukova okruženja. Svi zvučni efekti su pažljivo odabrani i sinkronizirani s akcijama u igri kako bi pružili realistično i imerzivno iskustvo.
+Zvučni efekti imaju specifičan i prepoznatljiv zvuk koji se savršeno uklapa u futuristički, neon-osvijetljen svijet igre. 
+Zvučni dizajn obuhvaća sljedeće elemente:
+- **Pucnjevi:** koristeći digitalne zvukove sa visokom stopom iskrivljenja (distortion), efekti pucnjave odjekuje sa energijom. Zvukovi su oštri, sa naglašenim visokim frekvencijama.
+- **Skakanj:** zvuk skakanja je napravljen koristeći sintetizirane tonove s brzim izvršavanjem efekta koji je visoke frekvencije.
+- **Interakcija** s okruženjem: efekti za otvaranje vrata, prikupljanje predmeta i aktiviranje različitih mehanizama koriste zvukove s digitalnim klikovima kako bi se pridonijelo ambijentu tehnologije.
+- **Umiranje Likova:** kada lik primi udarac ili umre, zvučni efekti su duboki i zloslutni, sa spuštanjem tona i dodavanjem reverberacije, što doprinosi dramatičnosti trenutka.
+- **Neprijatelji:** zvučni efekti koraka neprijatelja su duboki i teški kako bi se dodalo osjećaju straha i zlokobnosti neprijatelja. 
 
 ### 5.2. Glazba
 Glazba u igri prati akciju i mijenja se ovisno o situaciji. Uključuje energične skladbe tijekom borbi i napetih situacija te smirenije melodije tijekom istraživanja i manje intenzivnih trenutaka.
