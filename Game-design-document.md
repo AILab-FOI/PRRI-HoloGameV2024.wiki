@@ -170,15 +170,15 @@ Ova sekcija obuhvaća plan razvoja igre ključne točke u razvoju proračun i an
 
 # PREGLED PRORAČUNA
 
-| Vrsta troška              | 1. | 2. | 3. | 4. | Ukupno |
+| **Vrsta troška** | **1. mjesec** | **2. mjesec** | **3. mjesec** | **4. mjesec** | **Ukupno** |
 |---------------------------|----|----|----|----|--------|
 | **1. Plaće i nadoknade**  |    |    |    |    |        |
 | **Razvoj igre**           |    |    |    |    |        |
-| Projekt menadžer          | 1700 | 1500 | 1700 | 1700 | 6400   |
+| Projekt menadžer          | 1700 | 1500 | 1700 | 1500 | 6400   |
 | Glavni programer          | 1500 | 1200 | 1500 | 1200 | 5400   |
-| Senior programer          | 1200 | 1000 | 1200 | 1000 | 4400   |
+| Senior programer          | 1500 | 1000 | 1200 | 1200 | 4900   |
 | Junior programer          | 1000 | 1000 | 1000 | 1000 | 4000   |
-| Junior programer          | 0   | 0   | 0   | 1000 | 1000   |
+| Junior programer          | 0   | 0   | 1000   | 1000 | 2000   |
 | **Ukupno plaće razvoja**  |    |    |    |    | 22700  |
 | **Umjetnici/dizajneri**   |    |    |    |    |        |
 | Lead art designer         | 1500 | 1500 | 1500 | 1500 | 6000   |
@@ -198,10 +198,10 @@ Ova sekcija obuhvaća plan razvoja igre ključne točke u razvoju proračun i an
 | **2. Operativni troškovi**|    |    |    |    |        |
 | Uredski prostor           | 1000 | 1000 | 1000 | 1000 | 4000   |
 | Komunikacija i režije     | 200 | 200 | 200 | 200 | 800    |
-| Računala i oprema         | 5000 | 0   | 0   | 0   | 5000   |
-| Softver                   | 0   | 0   | 0   | 1000 | 1000   |
+| Računala i oprema         | 4000 | 0   | 0   | 0   | 4000   |
+| Softver                   | 8000   | 1000   | 1000   | 1000 | 11000   |
 | Marketinški troškovi      | 10000 | 0   | 0   | 0   | 10000  |
-| Online kampanje oglašavanje | 3000 | 0   | 0   | 2000 | 5000   |
+| Online kampanje oglašavanje | 3000 | 0   | 0   | 5000 | 8000   |
 | **Ukupni operativni troškovi** |    |    |    |    | 37800  |
 | **3. Dodatni troškovi**   |    |    |    |    |        |
 | Pravni troškovi           | 1500 | 1500 | 1500 | 1500 | 6000   |
