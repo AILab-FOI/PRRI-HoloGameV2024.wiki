@@ -102,16 +102,12 @@ U ovoj sekciji opisuje se kako igra koristi izazove da bi zadržala interes igra
 Igrač prelazi u sljedeću razinu ili svijet nakon uspješno završenih zadataka ili savladanih prepreka. Novi leveli uvode svježe izazove i dodatnu dinamiku, čime se igra održava zanimljivom i angažirajućom. Također, sakupljanje i otključavanje jačeg oružja omogućava igraču učinkovitije borbe protiv snažnijih neprijatelja u višim razinama. 
 
 
-
-
-
-
-
 ### 2.4. Sučelje i korisničko iskustvo
 **Početni zaslon**
 - Naziv igre: naziv igre je Neon Escape te se on nalazi na vrhu zaslona, tekst konstantno mijenja boju (crvena / zelena) te on treperi.
 - Glavni izbornik: elementi “Play” i “Quit”, označeni element je posebno naznačen crvenom pozadinom
 - Rub: početni zaslon ima rub koji također mijenja boju i treperi zajedno s tekstom
+
 **Završni zaslon**
 - Tekst: “You Won!” konstantno mijenja boju (crvena / zelena) te on treperi, također na završnom zaslonu postoji tekst “START (space) for exit” koji daje informaciju korisniku kako se vratiti na početni zaslon.
 - Rub: početni zaslon ima rub koji također mijenja boju i treperi zajedno s tekstom.
@@ -120,6 +116,7 @@ Igrač prelazi u sljedeću razinu ili svijet nakon uspješno završenih zadataka
 - Broj života: igrica pruža vizualni prikaz preostalih života
 - Prikaz trenutne puške: igrica pruža vizualni prikaz puške koja se trenutno koristi
 - Indikator levela: igrica prikazuje level na kojem se igrač trenutno nalazi
+
 **Kontrole**
 - Upute za kontrole: upute koje prikazuju osnovne kontrole igre na prvom levelu.
 
