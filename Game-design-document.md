@@ -108,13 +108,20 @@ Igrač prelazi u sljedeću razinu ili svijet nakon uspješno završenih zadataka
 
 
 ### 2.4. Sučelje i korisničko iskustvo
-Korisničko sučelje igra ključnu ulogu u stvaranju pozitivnog iskustva za igrača. Ova sekcija pokriva sve aspekte dizajna korisničkog sučelja i općeg korisničkog iskustva uključujući smještaj HUD elemenata navigaciju kroz izbornike i opću estetsku privlačnost igre.
+**Početni zaslon**
+- Naziv igre: naziv igre je Neon Escape te se on nalazi na vrhu zaslona, tekst konstantno mijenja boju (crvena / zelena) te on treperi.
+- Glavni izbornik: elementi “Play” i “Quit”, označeni element je posebno naznačen crvenom pozadinom
+- Rub: početni zaslon ima rub koji također mijenja boju i treperi zajedno s tekstom
+**Završni zaslon**
+- Tekst: “You Won!” konstantno mijenja boju (crvena / zelena) te on treperi, također na završnom zaslonu postoji tekst “START (space) for exit” koji daje informaciju korisniku kako se vratiti na početni zaslon.
+- Rub: početni zaslon ima rub koji također mijenja boju i treperi zajedno s tekstom.
 
-- **Korisničko sučelje (UI)**  
-Sučelje igre je jednostavno i intuitivno prikazuje sve potrebne informacije bez ometanja igrača. Uključuje prikaz života trenutnog oružja municije i skora.  
-Navigacija kroz izbornike je jednostavna i logična omogućavajući igračima brz i lagan pristup opcijama igre i informacijama.
-- **Korisničko iskustvo (UX)**  
-Igra je dizajnirana tako da pruža ugodno i zadovoljavajuće iskustvo igranja. Svi aspekti igre od mehanike do vizuala i zvuka usklađeni su kako bi igraču pružili cjelovito i uravnoteženo iskustvo.
+**Head-Up Display**
+- Broj života: igrica pruža vizualni prikaz preostalih života
+- Prikaz trenutne puške: igrica pruža vizualni prikaz puške koja se trenutno koristi
+- Indikator levela: igrica prikazuje level na kojem se igrač trenutno nalazi
+**Kontrole**
+- Upute za kontrole: upute koje prikazuju osnovne kontrole igre na prvom levelu.
 
 ## 3. Priča i okružje
 U ovom dijelu opisuju se postavke svijeta i likovi unutar igre. Fokus je na priči koja se odvija u pozadini igre i kako ona doprinosi općem osjećaju uronjenosti u svijet igre.
