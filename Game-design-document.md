@@ -149,38 +149,69 @@ U ovom poglavlju istražujemo audiosferu igre, od zvučnih efekata koji oblikuju
 Zvučni efekti imaju specifičan i prepoznatljiv zvuk koji se savršeno uklapa u futuristički, neon-osvijetljen svijet igre. 
 Zvučni dizajn obuhvaća sljedeće elemente:
 - **Pucnjevi:** koristeći digitalne zvukove sa visokom stopom iskrivljenja (distortion), efekti pucnjave odjekuje sa energijom. Zvukovi su oštri, sa naglašenim visokim frekvencijama.
-- **Skakanj:** zvuk skakanja je napravljen koristeći sintetizirane tonove s brzim izvršavanjem efekta koji je visoke frekvencije.
+- **Skakanje:** zvuk skakanja je napravljen koristeći sintetizirane tonove s brzim izvršavanjem efekta koji je visoke frekvencije.
 - **Interakcija** s okruženjem: efekti za otvaranje vrata, prikupljanje predmeta i aktiviranje različitih mehanizama koriste zvukove s digitalnim klikovima kako bi se pridonijelo ambijentu tehnologije.
 - **Umiranje Likova:** kada lik primi udarac ili umre, zvučni efekti su duboki i zloslutni, sa spuštanjem tona i dodavanjem reverberacije, što doprinosi dramatičnosti trenutka.
 - **Neprijatelji:** zvučni efekti koraka neprijatelja su duboki i teški kako bi se dodalo osjećaju straha i zlokobnosti neprijatelja. 
 
-### 5.2. Glazba
-Glazba u igri prati akciju i mijenja se ovisno o situaciji. Uključuje energične skladbe tijekom borbi i napetih situacija te smirenije melodije tijekom istraživanja i manje intenzivnih trenutaka.
-
 ## 6. Tehnički opis
-Ovaj dio opisuje tehničke aspekte igre uključujući korištene tehnologije platforme za koje je igra dostupna i sustavske zahtjeve.
+Ovdje se  detaljno proučava tehnološka strana igre. Analiziramo stroj igre koji je korišten za razvoj, razmatramo na kojim platformama će igra biti objavljena te dajemo pregled sustavnih zahtjeva, uključujući strojnu opremu, programsku opremu te mrežnu opremu ako je primjenjivo.
 
 ### 6.1. Stroj igre
-Igra je razvijena korištenjem TIC-80 konzole što omogućava jednostavno programiranje i kreiranje retro stil igara.
+Stroj igre koji se koristi za projekt je hologramski ventilator sastavljen od LED dioda smještenih na rotirajućim propelama. Ovaj uređaj stvara trodimenzionalne slike kroz brzu rotaciju i sinkronizirano paljenje LED dioda, koristeći fenomen poznat kao persistence of vision. Raspberry Pi, odabrani za upravljačku jedinicu, koordinira prikaz slika i interakciju sa samom igrom koja se izvodi unutar TIC-80 okruženja.
+
+Hardversko povezivanje obuhvaća Raspberry Pi koji je spojen s hologramskim ventilatorom preko specifično konfiguriranih GPIO pinova. Komunikacijski protokoli, poput SPI ili UART, omogućuju pouzdanu razmjenu podataka između Raspberry Pi-a i kontrolera ventilatora. Uređaj je poznatiji kao HologameV te se nalazi u zgradi fakulteta.
+
+Softverski stog sastoji se od operativnog sustava Raspberry Pi-a, Pythona, i dodatnih biblioteka potrebnih za manipulaciju pinovima i komunikaciju s TIC-80 okruženjem. Skripte pisane u Pythonu pokreću se izravno na Raspberry Pi-u ili preko HDMI porta, omogućujući precizno kontroliranje LED dioda na ventilatoru za prikaz igre te vjerno imitiranje zaslona računala.
+
+Slike koje se prikazuju korisnicima generirane se unutar TIC-80 okruženja, koje je dizajnirano za stvaranje igara inspiriranih retro estetikom. Spriteovi i elementi igre se programiraju i animiraju unutar istog okruženja, a potom se pretvaraju u formate pogodne za prikaz na HologameV zaslonu. Algoritmi koji se koriste za ovu konverziju temeljeni su na preciznom tajmingu i brzini rotacije ventilatora kako bi se stvorila koherentna slika.
+
+Interakcija igrača s igrom preko korisničkog sučelja, kao što su kontroler ili tipkovnica, obrađuje se unutar Python skripti. Ove skripte prevode korisničke naredbe u akcije unutar TIC-80 okruženja i dalje u sinkronizirane slike koje se prikazuju na ventilatoru. Detalji ovoj interakciji su bitni za omogućavanje fluidnog iskustva igranja.
+
+Sigurnost korisnika i opreme se ne smije zanemariti. Dokumentacija uključuje protokole za osiguravanje sigurnosti oko uređaja, kao i upute za redovito održavanje i dijagnostiku problema kao i preporučene korake korištenja. Sigurnosne mjere uključuju postavljanje sigurnosnog razmaka i osiguravanje da su sve komponente pravilno zategnute i funkcionalne.
+
 
 ### 6.2. Platforme
-Igra je dostupna za Windows Mac i Linux platforme.
+Igra, 2D platformer s cyberpunk tematikom, prvotno će biti plasirana na itch.io. Itch.io je široko priznata kao glavna digitalna tržnica i platforma koja podupire nezavisne kreatore i developere videoigara. Na ovoj platformi, naša igra će imati vlastitu prilagodljivu stranicu za lansiranje, koja će poslužiti kao središnje mjesto za distribuciju, promociju i interakciju s korisnicima.
+
+Itch.io nudi nekoliko prednosti za indie igre kao što je naša. Pruža nam slobodu da sami odredimo cijenu igre i ponudimo opcije plaćanja koja uključuju "plati koliko želiš", omogućujući korisnicima da podrže projekt s iznosom koji oni smatraju primjerenim. Također, itch.io nudi detaljnu analitiku, što nam omogućava da pratimo uspjeh igre kroz stvarno vrijeme preuzimanja i prodaju, pružajući dragocjen uvid koji možemo iskoristiti za daljnje poboljšanje igre.
+
+Prisutnost na itch.io također će omogućiti prikupljanje povratnih informacija od zajednice igrača i developera. Community stranice i forumi na itch.io su idealna mjesta za dijalog s igračima, dijeljenje ažuriranja i pružanje podrške našim korisnicima.
+
+U budućnosti, bit će razmotrena opcija proširenja distribucije igre na dodatne platforme kao što je Steam, jedna od vodećih platformi za distribuciju digitalnih igara. Ovo bi zahtijevalo prolazak kroz Steam Greenlight proces, ili njegovog nasljednika Steam Direct. Steam pruža ogroman doseg potencijalnih kupaca i sofisticirane marketinške alate poput korisničkih recenzija, zajednice, dostignuća i Steam Workshopa, no za početak budući da je riječ o edukacijskom projektu cilj je zadovoljit uvjete polaganja kolegija.
+
+Potrebno je napomenuti kako lansiranje na Steamu donosi veću vidljivost i potencijal za veće prihode, također podrazumijeva dodatne troškove i potrebu za ispunjavanjem strožih kriterija kvalitete i pravila platforme.
+
 
 ### 6.3. Sustavski zahtjevi
+Projektni tim je za stvaranje igre koristio TIC-80, koji služi kao "fantasy console" za razvoj i testiranje igre. TIC-80 pruža integrirano okruženje s alatima za kodiranje, dizajniranje i komponiranje, sve u jednom, što omogućuje stvaranje igre s retro estetikom i doživljajem. Python je upotrijebljen kao primarni jezik za skriptiranje, zbog svoje široko prihvaćene sintakse i bogate podrške biblioteka koje olakšavaju razvoj.
 
+Grafički sadržaj je kreiran korištenjem Adobe Photoshopa i Illustratora, dvaju moćnih alata za obradu slika i vektorsko crtanje, omogućavajući dizajnerima da stvaraju detaljne spriteove i teksture koji su u skladu s cyberpunk temom igre. Za programiranje i uređivanje koda, tim je odabrao Visual Studio Code, popularni izvorni uređivač koda koji nudi brojne ekstenzije i integraciju s gitom za verzioniranje koda.
+
+GitHub je poslužio kao ključna platforma za verzioniranje koda i kolaboraciju, omogućavajući timu da efikasno upravlja promjenama i doprinosima koda. Također, GitHub je olakšao reviziju koda i slijed izdavanja novih verzija igre, što je kritično za održavanje organizacije i transparentnosti u razvojnom procesu.
+
+Komunikacija unutar tima bila je ključna za uspjeh projekta. WhatsApp i Discord su korišteni kao glavni kanali za dnevnu komunikaciju i koordinaciju. Discord je, posebice, omogućio timu da organizira kanale specifične za različite aspekte projekta, uključujući razvoj, dizajn, i testiranje igre.
+
+Za kreiranje zvučnih zapisa i efekata, FL Studio je bio izbor zbog svoje svestranosti i profesionalnih alata koji su potrebni za stvaranje visokokvalitetne glazbe i zvukova koji dopunjuju atmosferu igre.
+
+Konačno, za distribuciju igre i prikupljanje povratnih informacija od zajednice, tim je odabrao itch.io. Ova platforma nije samo poslužila kao sredstvo za objavljivanje igre, već i kao platforma za interakciju s korisnicima i prikupljanje vrijednih uvida koji su mogli biti iskorišteni za poboljšanje igre.
+
+Svi ovi alati i sustavi su odabrani s ciljem stvaranja fluidnog i integriranog iskustva razvoja, omogućujući timu da održi visoku razinu produktivnosti i kvalitete kroz cijeli proces razvoja igre. Sustavski zahtjevi su pažljivo razmotreni kako bi podržali specifične potrebe projekta, od početne ideje do konačnog lansiranja na tržištu. 
 
 ## 7. Plan razvoja
-Ova sekcija obuhvaća plan razvoja igre ključne točke u razvoju proračun i analizu rizika.
+U ovom poglavlju detaljno analiziramo korake potrebne za razvoj igre. Razmatramo ključne točke razvoja i njihove očekivane datume dovršetka, pružamo pregled proračuna koji obuhvaća softver, hardver i troškove rada, te provodimo analizu rizika identificirajući potencijalne prijetnje i strategije za njihovo ublažavanje.
 
 ### 7.1. Ključne točke
-- **Alpha verzija:** Testiranje osnovnih mehanika igre.
-- **Beta verzija:** Dodavanje svih sadržaja i funkcionalnosti početak testiranja bugova.
-- **Release kandidat:** Završno testiranje i poliranje igre prije konačnog izdanja.
+Ključne točke razvoja videoigre su dizajn igrice, razvoj početne verzije, testiranje osnovne verzije, razvoj završne verzije, testiranje završne verzije, isporuka igrice i dokumentiranje.
+Prva točka razvoja je dizajn same igrice. Dizajn igrice uključuje osmišljavanje same priče videoigre, dizajn izgleda levela, igrača i protivnika. Očekivani datum završetka ove faze je od 22. do 28. travnja.
+
+Sljedeća ključna točka razvoja videoigre je razvoj početne verzije koja sadrži razvoj osnovnih objekata i sustava, programiranje kontrola i povezivanje osnovnih dijelova igrice. Očekivani datum završetka razvoja početne verzije je od 29. travnja do 5. svibnja. 
+
+Treća točka razvoja je testiranje početne verzije na platformi HoloGame-V s očekivanim datumom izvršavanja 8. svibnja .
+
+Razvoj završne verzije sljedeća je točka razvoja, a sadrži popravljanje uočenih nedostataka pri testiranju, izradu konačne grafike, razvoj levela i povezivanje igrice u cjelinu. Datum očekivanog završetka ove faze je od 27. svibnja do 2. lipnja. Nakon razvoja završne verzije slijedi njeno testiranje čiji je očekivano rok do 16. lipnja. Očekivani datum isporuke igrice je 17.lipanj.
 
 ### 7.2. Pregled proračuna
-
-# PREGLED PRORAČUNA
-
 | **Vrsta troška** | **1. mjesec** | **2. mjesec** | **3. mjesec** | **4. mjesec** | **Ukupno** |
 |---------------------------|----|----|----|----|--------|
 | **1. Plaće i nadoknade**  |    |    |    |    |        |
@@ -222,30 +253,47 @@ Ova sekcija obuhvaća plan razvoja igre ključne točke u razvoju proračun i an
 | **4. UKUPNO**             |    |    |    |    | 130680 |
 
 
-
 ### 7.3. Analiza rizika
-Analiza potencijalnih rizika u razvoju igre i strategije za njihovo ublažavanje uključujući tehničke probleme financijske rizike i rizike vezane uz tim.
+Rizici su neizbježan dio svakog projekta, pa tako i razvoja videoigre. Razumijevanje potencijalnih problema i priprema odgovarajućih kontingencijskih planova ključni su za uspješno vođenje projekta. Jedan od glavnih rizika s kojima se možemo suočiti je nedostatak vremena za dovršetak svih planiranih elemenata igre. U slučaju takvog scenarija, ključno je prioritetno razviti najvažnije elemente igre i ostaviti manje bitne za kasnije. Dobro planiranje i redovito praćenje napretka projekta također su neophodni, a po potrebi treba biti spremni angažirati dodatne resurse.
+Tehnički problemi također mogu izazvati zastoje u razvoju. Neočekivane poteškoće s programiranjem, fizikom igre ili integracijom različitih elemenata mogu biti izazovne. U takvim situacijama, korisno je koristiti jednostavnije tehnike i alate za razvoj, kao i podijeliti probleme na manje rješive dijelove. Traženje pomoći od mentora, profesora ili online foruma također može biti korisno, kao i uključivanje testiranja u rane faze projekta.
+Nedostatak resursa, bilo da se radi o glazbi, zvučnim efektima, hardveru ili softveru, također može predstavljati izazov. U takvim situacijama, korisno je koristiti besplatne resurse ili stvoriti vlastite. Praćenje i upravljanje potrošnjom resursa ključno je kako bi se osiguralo da su dostupni potrebni resursi tijekom cijelog projekta. Također, traženje podrške od fakultetskih resursa ili drugih kolega može pomoći u prevladavanju nedostatka resursa, kao i suočavanje s manjim brojem nivoa ili elemenata u igri.
+Neslaganje u timu može biti još jedan izazov koji treba riješiti. Uvođenje jasnih procesa donošenja odluka, aktivno slušanje i poštovanje mišljenja svih članova tima te fokusiranje na zajedničke ciljeve projekta ključno je za prevladavanje takvih problema.
+Gubitak članova tima ili nedostatak motivacije također su rizici koji se mogu pojaviti tijekom projekta. Redoviti sastanci tima, postavljanje realnih ciljeva i zadatka te uključivanje zabavnih elemenata u proces razvoja mogu pomoći u održavanju visoke razine motivacije članova tima.
+Reputacijski rizik, poput negativnih ocjena ili komentara od profesora ili kolega, također može biti problematičan. Aktivno prihvaćanje konstruktivne kritike i prilagodba projektnih aktivnosti kako bi se poboljšala kvaliteta rada ključni su za rješavanje takvih problema.
+Na kraju, kršenje autorskih prava ili tuđih intelektualnih vlasništva također može predstavljati ozbiljan problem. Pažljivo istraživanje pravnih aspekata i osiguravanje da su svi elementi igre originalni ili da imamo pravo korištenja tuđih resursa ključno je za izbjegavanje ovog rizika.
 
 ## 8. Marketing i monetizacija
-Ova sekcija pokriva marketinšku strategiju i plan monetizacije igre.
+U ovom poglavlju detaljno istražujemo ključne strategije za promociju i profitabilnost igre. Analiziramo marketinšku strategiju koja obuhvaća načine promocije igre, dok detaljno razmatramo strategiju monetizacije koja uključuje modele poput cijene kupnje, kupovine unutar aplikacije ili prihoda od oglasa, istražujući kako će igra generirati prihod.
 
 ### 8.1. Marketinška strategija
-Plan uključuje promociju igre putem društvenih mreža gaming portala recenzija i suradnje s influencerima.
+Strategija marketinga za ovaj projekt je pažljivo osmišljena s ciljem privlačenja široke publike i maksimalnog iskorištavanja digitalnih kanala. Centralni element strategije je korištenje društvenih mreža za stvaranje angažirajućeg sadržaja koji će potaknuti interakciju i dijeljenje među korisnicima. Uz redovite objave na platformama poput Facebooka, Instagrama, X-a i YouTubea, tim planira razviti seriju promotivnih videa koji će uključivati dubinske analize značajki igre i razgovore s članovima razvojnog tima. Video materijali ne samo da će informirati potencijalne igrače o igri, već će i pomoći u izgradnji zajednice oko igre prije njezina službenog lansiranja.
 
 ### 8.2. Strategija monetizacije
-Igra će biti dostupna kao jednokratna kupnja s mogućnošću dodatnih DLC sadržaja u budućnosti.
+Strategija monetizacije je multifunkcionalna i dizajnirana da maksimizira prihode kroz različite kanale. Početni model monetizacije temelji se na jednokratnoj kupnji igre putem platforme itch.io. Ovaj pristup omogućava igračima da za fiksnu cijenu pristupe cijelom sadržaju igre, bez dodatnih troškova. Međutim, kako bi se dodatno potaknula financijska održivost projekta, razmatra se uvođenje mikrotransakcija koje će igračima omogućiti kupnju estetskih dodataka, kao što su posebni kostimi ili unikatni vizualni efekti, koji ne utječu na ravnotežu igre.
+
+Daljnji plan nakon završetka primarnih ciljeva projekta te zadovoljavanje uvjeta na kolegiju je uključuje odnosno stvaranje posebnih vizuala to jest skinova koje igrači mogu otključati plaćanjem ili velikim napretkom unutar određenih razina. Ovaj model omogućava kontinuirani razvoj novih sadržaja i održava interes igrača na duži rok, budući da mogu posjedovati personalizirani lik unutar video igre. Paralelno s tim, jedna od mogućih opcija je implementacija nenametljivih oglasa unutar besplatne verzije igre, koja bi privukla širi krug korisnika i generirala prihode od oglašavanja, sve uz minimalno narušavanje korisničkog iskustva.
+
+U konačnici, kombinacija ovih strategija omogućava prilagodbu monetizacije u skladu s reakcijama i preferencijama korisnika, osiguravajući tako ne samo financijsku isplativost projekta, već i zadovoljstvo i lojalnost igrača.
 
 ## 9. Dodaci
-Ova sekcija uključuje dodatne informacije kao što su reference izvori i licence riječnik pojmova te dnevnik promjena.
 
 ### 9.1. Reference
-Reference korištene tijekom razvoja igre i pisanja dokumentacije.
+Naša 2D platformerska igra inspirirana je bogatim svijetom i tehnologijom popularne igre "Cyberpunk 2077", koja istražuje teme i društvene izazove unutar futurističkog urbanog okruženja, čiji su se vizualni stil i tematska dubina osjetno odrazili na projekt koji je za cilj imao prikazati grafiku igre iz 80-ih i 90-ig godina. Naš projekt kombinira klasične elemente cyberpunka s naprednom tehnologijom, kako bi stvorili igru koja odaje počast prošlim vizijama budućnosti.
 
 ### 9.2. Izvori i licence
-Informacije o korištenim izvorima i licencama za grafiku zvuk i ostale resurse.
+Tijekom razvoja naše 2D platformerske igre s cyberpunk tematikom, sav vizualni sadržaj, uključujući spriteove i pozadine, kao i zvučne efekte i glazbu, kreiran je ručno od strane našeg tima koristeći TIC-80 platformu. Ovaj pristup nam je omogućio da stvorimo jedinstven izgled i osjećaj igre koji se savršeno uklapaju u atmosferu koju smo željeli postići.
+Sav programski kod koji smo razvili za igru pohranjen je i dostupan na GitHubu, gdje je objavljen pod GNU General Public License v3.0 (GPL-3.0). Ova licenca omogućava drugima da slobodno koriste, mijenjaju i dijele naš kod pod istim uvjetima. Odabrali smo GPL-3.0 jer potiče suradnju i dijeljenje između developera, pružajući svima priliku da unaprijede i prošire naš projekt.
+Koristeći TIC-80 za stvaranje svih elemenata igre, osigurali smo da naš rad ostane originalan i neovisan o vanjskim resursima, što nas štiti od pravnih problema koji mogu nastati zbog korištenja tuđih materijala. Također, snažno vjerujemo u ideju otvorenog koda i zajedničko unaprjeđenje tehnologije i umjetnosti, što je razlog zašto smo odabrali GPL-3.0 licencu, promičući transparentnost i suradnički duh unutar zajednice.
 
-### 9.3. Riječnik
-Pojmovnik korištenih termina u dokumentaciji.
+### 9.3. Rječnik
+Cyberpunk - Žanr znanstvene fantastike koji se fokusira na futuristička društva obilježena visokom tehnologijom i niskim životnim standardima. Često istražuje složene teme poput umjetne inteligencije, korporacijske kontrole, i etičkih dilema u tehnološki naprednim društvima.
+
+TIC-80 - Mala računalna platforma koja simulira starije igraće konzole, omogućujući korisnicima da kreiraju, igraju i dijele jednostavne video igre. TIC-80 uključuje alate za programiranje, stvaranje grafike i zvuka unutar jednog integriranog sučelja.
+
+GitHub - Web-bazirana platforma za verzioniranje i suradnju u razvoju softvera, koja omogućava korisnicima da pohranjuju, upravljaju i prate izmjene u svom programskom kodu. GitHub je široko korišten u industriji softvera za upravljanje projektima.
+Indie igre - Video igre koje su obično razvijene i objavljene od strane pojedinaca ili malih timova bez značajne financijske podrške velikih izdavačkih kuća. Indie igre su poznate po inovativnosti, kreativnosti i raznolikosti.
+
+Raspberry Pi - Kompaktno, jednopločno računalo razvijeno u Velikoj Britaniji od strane Raspberry Pi Foundation. Raspberry Pi je dizajniran da promiče učenje računalnih znanosti u školama i u razvojnim zemljama, ali je također popularan među hobistima i profesionalcima za različite projekte uključujući automatizaciju domova, izradu igara, i razne DIY (do-it-yourself) projekte zbog svoje pristupačnosti, fleksibilnosti i sposobnosti izvršavanja različitih operativnih sustava i programskih jezika.
 
 ### 9.4. Dnevnik promjena
 | **Datum promjene** | **Ime i prezime**   | **Promjena**                 |
