@@ -170,7 +170,7 @@ Ova sekcija obuhvaća plan razvoja igre ključne točke u razvoju proračun i an
 
 | Vrsta troška | Mjeseci | 1. | 2. | 3. | 4. | Ukupno |
 |---|---|---|---|---|---|---|
-| Plaće i nadoknade | Razvoj | 22.700 | 22.700 | 22.700 | 22.700 | 90.800 |
+| 1. Plaće i nadoknade | Razvoj | 22.700 | 22.700 | 22.700 | 22.700 | 90.800 |
 | | Umjetnici/dizajneri | 25.600 | 25.600 | 25.600 | 25.600 | 102.400 |
 | Ukupno | | 48.300 | 48.300 | 48.300 | 48.300 | 190.200 |
 | Operativni troškovi | Računala i oprema | 4.000 | 4.000 | 4.000 | 4.000 | 16.000 |
