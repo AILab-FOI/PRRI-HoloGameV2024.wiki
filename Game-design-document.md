@@ -1,23 +1,23 @@
 # 1. Neon Escape v0.1
 
 ## 1.1. Projektni tim:
-Magdalena Markovinović  
-Niko Lončar  
-David Matijanić  
-Dino Primorac  
-Vito Petrinjak  
-Marin Orejaš  
-Leonardo Andrašić  
-Ilan Blažek  
-Roko Horvat  
-Nimaj Dupanović  
-Marko Posavec  
-Šime Braica  
-Toni Ivanović  
+- Magdalena Markovinović  
+- Niko Lončar  
+- David Matijanić  
+- Dino Primorac  
+- Vito Petrinjak  
+- Marin Orejaš  
+- Leonardo Andrašić  
+- Ilan Blažek  
+- Roko Horvat  
+- Nimaj Dupanović  
+- Marko Posavec  
+- Šime Braica  
+- Toni Ivanović  
 
 Varaždin, Travanj 2024.
 
-## 1.2. Sadržaj
+## Sadržaj
 1. [Sažetak](#1-sažetak)
 2. [Igranje](#2-igranje)
     - [Mehanike igre](#21-mehanike-igre)
