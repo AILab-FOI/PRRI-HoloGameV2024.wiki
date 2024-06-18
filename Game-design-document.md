@@ -168,17 +168,48 @@ Ova sekcija obuhvaća plan razvoja igre ključne točke u razvoju proračun i an
 
 ### 7.2. Pregled proračuna
 
-| Vrsta troška | Mjeseci | 1. | 2. | 3. | 4. | Ukupno |
-|---|---|---|---|---|---|---|
-| 1. Plaće i nadoknade | Razvoj | 22.700 | 22.700 | 22.700 | 22.700 | 90.800 |
-| | Umjetnici/dizajneri | 25.600 | 25.600 | 25.600 | 25.600 | 102.400 |
-| Ukupno | | 48.300 | 48.300 | 48.300 | 48.300 | 190.200 |
-| Operativni troškovi | Računala i oprema | 4.000 | 4.000 | 4.000 | 4.000 | 16.000 |
-| | Marketing | 10.000 | 10.000 | 10.000 | 10.000 | 40.000 |
-| | Ukupno | 14.000 | 14.000 | 14.000 | 14.000 | 56.000 |
-| Dodatni troškovi | Pravni troškovi | 1.500 | 1.500 | 1.500 | 1.500 | 6.000 |
-| | Ukupno | 1.500 | 1.500 | 1.500 | 1.500 | 6.000 |
-| Ukupni troškovi | | 63.800 | 63.800 | 63.800 | 63.800 | 252.200 |
+# PREGLED PRORAČUNA
+
+| Vrsta troška              | 1. | 2. | 3. | 4. | Ukupno |
+|---------------------------|----|----|----|----|--------|
+| **1. Plaće i nadoknade**  |    |    |    |    |        |
+| **Razvoj igre**           |    |    |    |    |        |
+| Projekt menadžer          | 1700 | 1500 | 1700 | 1700 | 6400   |
+| Glavni programer          | 1500 | 1200 | 1500 | 1200 | 5400   |
+| Senior programer          | 1200 | 1000 | 1200 | 1000 | 4400   |
+| Junior programer          | 1000 | 1000 | 1000 | 1000 | 4000   |
+| Junior programer          | 0   | 0   | 0   | 1000 | 1000   |
+| **Ukupno plaće razvoja**  |    |    |    |    | 22700  |
+| **Umjetnici/dizajneri**   |    |    |    |    |        |
+| Lead art designer         | 1500 | 1500 | 1500 | 1500 | 6000   |
+| Level designer            | 1200 | 1200 | 1200 | 1200 | 4800   |
+| Character designer i artist | 1200 | 1200 | 1200 | 1200 | 4800   |
+| 2D level i UI/UX dizajner | 1300 | 1300 | 1300 | 1300 | 5200   |
+| Inženjer zvuka            | 1200 | 1200 | 1200 | 1200 | 4800   |
+| **Ukupno plaće umjetnika/dizajnera** |    |    |    |    | 25600  |
+| **Marketing i podrška**   |    |    |    |    |        |
+| Marketing lead            | 2000 | 2000 | 2000 | 2000 | 8000   |
+| QA manager                | 1600 | 1600 | 1600 | 1600 | 6400   |
+| Stručnjak za DM           | 1800 | 1800 | 1800 | 1800 | 7200   |
+| **Ukupno plaće marketinga i podrške** |    |    |    |    | 21600  |
+| **Porezi i doprinosi**    |    |    |    |    |        |
+| Porez (20%)               |    |    |    |    | 13980  |
+| **Ukupno porez**          |    |    |    |    | 13980  |
+| **2. Operativni troškovi**|    |    |    |    |        |
+| Uredski prostor           | 1000 | 1000 | 1000 | 1000 | 4000   |
+| Komunikacija i režije     | 200 | 200 | 200 | 200 | 800    |
+| Računala i oprema         | 5000 | 0   | 0   | 0   | 5000   |
+| Softver                   | 0   | 0   | 0   | 1000 | 1000   |
+| Marketinški troškovi      | 10000 | 0   | 0   | 0   | 10000  |
+| Online kampanje oglašavanje | 3000 | 0   | 0   | 2000 | 5000   |
+| **Ukupni operativni troškovi** |    |    |    |    | 37800  |
+| **3. Dodatni troškovi**   |    |    |    |    |        |
+| Pravni troškovi           | 1500 | 1500 | 1500 | 1500 | 6000   |
+| Neplanirani troškovi      | 250 | 250 | 250 | 250 | 1000   |
+| Podugovaranje             | 500 | 500 | 500 | 500 | 2000   |
+| **Ukupni dodatni troškovi** |    |    |    |    | 9000   |
+| **4. UKUPNO**             |    |    |    |    | 130680 |
+
 
 
 ### 7.3. Analiza rizika
