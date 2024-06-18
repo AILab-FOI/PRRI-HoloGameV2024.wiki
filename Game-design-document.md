@@ -98,7 +98,7 @@ U ovoj sekciji opisuje se kako igra koristi izazove da bi zadržala interes igra
   Prepreke kao što su šiljci i područja sa lavom oduzimaju sav život igraču ako dođe u koliziju s njima. Igrač mora pažljivo izbjegavati ove opasnosti skakanjem i planiranjem kretanja.  
   Također postoje robotski stražari koji mogu pucati na igrača i nanijeti mu štetu. Dolazak u koliziju s neprijateljem isto nanosi štetu igraču. Neprijatelji postaju progresivno jači svakom novom razinom, što ih čini težim za poraziti i izbjeći.
 
-- **Nagrade** 
+- **Nagrade**
 Igrač prelazi u sljedeću razinu ili svijet nakon uspješno završenih zadataka ili savladanih prepreka. Novi leveli uvode svježe izazove i dodatnu dinamiku, čime se igra održava zanimljivom i angažirajućom. Također, sakupljanje i otključavanje jačeg oružja omogućava igraču učinkovitije borbe protiv snažnijih neprijatelja u višim razinama. 
 
 
@@ -121,13 +121,13 @@ Igrač prelazi u sljedeću razinu ili svijet nakon uspješno završenih zadataka
 - Upute za kontrole: upute koje prikazuju osnovne kontrole igre na prvom levelu.
 
 ## 3. Priča i okružje
-U ovom dijelu opisuju se postavke svijeta i likovi unutar igre. Fokus je na priči koja se odvija u pozadini igre i kako ona doprinosi općem osjećaju uronjenosti u svijet igre.
+U ovom poglavlju opisuju se likovi i svijet u kojem će se odvijati radnja videoigre.
 
 ### 3.1. Postavke svijeta
-Svijet igre je smješten u distopijski cyberpunk univerzum. Veliki gradovi preplavljeni su neonima i visokim tehnologijama ali također su ispunjeni opasnostima i skrivenim prijetnjama. Igrači istražuju ovaj složeni svijet kroz različite razine koje prikazuju različite aspekte i lokacije unutar njega.
+Svijet videoigre smješten je u futuristički ambijent. Glavni junak započinje svoj bijeg iz velike tvornice čipova korporacije "Nova Tech". Na svom putu izbjegava robotske stražare, smrtonosne šiljke i lavu. Tvornica kroz koju prolazi prepuna je platformi koje omogućuju igraču penjanje kako bi izbjegao neprijatelje, ljestava koje pomažu igraču da dosegne nepristupačna mjesta te vrata koja služe za prelazak na sljedeći nivo. Okruženje je opremljeno strojevima, računalima i drugim futurističkim predmetima, čime se dodatno pojačava dojam bijega iz futurističke tvornice
 
 ### 3.2. Likovi
-Glavni lik je hrabri buntovnik koji se bori protiv korumpiranih sila koje vladaju svijetom. Ostali likovi uključuju neprijatelje saveznike i neutralne NPC-e koji igraju različite uloge unutar priče i gameplaya.
+Glavni lik videoigre je Triden, običan radnik koji postaje heroj otpora. Triden je hrabar i odlučan, sposoban suprostaviti se moćnoj korporaciji kako bi zaštitio slobodu i istinu. Njegove vještine skakanja i brzina čine ga neustrašivim u bijegu od stražara koji ga pokušavaju spriječiti te izazovima koje mu postavlja okolina. 
 
 ## 4. Vizuali
 Ovaj dio pokriva vizualni stil igre uključujući dizajn likova okruženja i drugih grafičkih elemenata. Fokus je na stvaranju koherentnog i estetski privlačnog vizualnog identiteta igre.
